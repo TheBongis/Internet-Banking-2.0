@@ -1,0 +1,2589 @@
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="shortcut icon" href="/src/images/logo.png" type="image/x-icon" />
+    <title>Internet Banking - Settings</title>
+    <link rel="stylesheet" href="/dist/css/output.css" />
+    <link rel="stylesheet" href="/src/css/style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap" rel="stylesheet" />
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/flowbite/2.2.0/flowbite.min.css" rel="stylesheet" />
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/flowbite/2.3.0/flowbite.min.js"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            lucide.createIcons();
+        });
+    </script>
+</head>
+
+<body class="h-screen bg-gray-50 font-Manrope">
+    <button data-drawer-target="sidebar_btn" data-drawer-toggle="sidebar_btn" aria-controls="sidebar_btn" type="button"
+        class="inline-flex items-center px-8 py-4 text-sm text-gray-500 rounded-lg lg:hidden hover:bg-gray-100 focus:outline-none focus:ring-2 focus:ring-gray-200">
+        <span class="sr-only">Open sidebar</span>
+        <svg class="w-5 h-5" aria-hidden="true" fill="currentColor" viewBox="0 0 20 20"
+            xmlns="http://www.w3.org/2000/svg">
+            <path clip-rule="evenodd" fill-rule="evenodd"
+                d="M2 4.75A.75.75 0 012.75 4h14.5a.75.75 0 010 1.5H2.75A.75.75 0 012 4.75zm0 10.5a.75.75 0 01.75-.75h7.5a.75.75 0 010 1.5h-7.5a.75.75 0 01-.75-.75zM2 10a.75.75 0 01.75-.75h14.5a.75.75 0 010 1.5H2.75A.75.75 0 012 10z">
+            </path>
+        </svg>
+    </button>
+
+    <aside id="sidebar_btn"
+        class="fixed top-0 left-0 z-40 w-64 h-screen transition-transform -translate-x-full lg:!translate-x-0"
+        aria-label="Sidebar">
+        <div class="flex flex-col justify-between h-full px-3 py-4 overflow-y-auto bg-white">
+            <!-- TOP SECTION -->
+            <div class="top-nav">
+                <a href="dashboard.html" class="flex items-center mb-4">
+                    <img src="../images/logo-wide.png" class="h-20 sm:h-20" alt="Flowbite Logo" />
+                </a>
+
+                <ul class="space-y-2 text-sm font-medium">
+                    <li>
+                        <a href="dashboard.html"
+                            class="flex items-center p-2 text-gray-900 rounded-lg hover:bg-gray-100 group">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"
+                                class="w-5 h-5 text-gray-600 transition duration-75 shrink-0 group-hover:text-gray-900">
+                                <path fill-rule="evenodd"
+                                    d="M2.25 13.5a8.25 8.25 0 0 1 8.25-8.25.75.75 0 0 1 .75.75v6.75H18a.75.75 0 0 1 .75.75 8.25 8.25 0 0 1-16.5 0Z"
+                                    clip-rule="evenodd" />
+                                <path fill-rule="evenodd"
+                                    d="M12.75 3a.75.75 0 0 1 .75-.75 8.25 8.25 0 0 1 8.25 8.25.75.75 0 0 1-.75.75h-7.5a.75.75 0 0 1-.75-.75V3Z"
+                                    clip-rule="evenodd" />
+                            </svg>
+                            <span class="ms-3">Dashboard</span>
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="my_accounts.html"
+                            class="flex items-center p-2 text-gray-900 rounded-lg hover:bg-gray-100 group">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"
+                                class="w-5 h-5 text-gray-600 transition duration-75 shrink-0 group-hover:text-gray-900">
+                                <path
+                                    d="M11.584 2.376a.75.75 0 0 1 .832 0l9 6a.75.75 0 1 1-.832 1.248L12 3.901 3.416 9.624a.75.75 0 0 1-.832-1.248l9-6Z" />
+                                <path fill-rule="evenodd"
+                                    d="M20.25 10.332v9.918H21a.75.75 0 0 1 0 1.5H3a.75.75 0 0 1 0-1.5h.75v-9.918a.75.75 0 0 1 .634-.74A49.109 49.109 0 0 1 12 9c2.59 0 5.134.202 7.616.592a.75.75 0 0 1 .634.74Zm-7.5 2.418a.75.75 0 0 0-1.5 0v6.75a.75.75 0 0 0 1.5 0v-6.75Zm3-.75a.75.75 0 0 1 .75.75v6.75a.75.75 0 0 1-1.5 0v-6.75a.75.75 0 0 1 .75-.75ZM9 12.75a.75.75 0 0 0-1.5 0v6.75a.75.75 0 0 0 1.5 0v-6.75Z"
+                                    clip-rule="evenodd" />
+                                <path d="M12 7.875a1.125 1.125 0 1 0 0-2.25 1.125 1.125 0 0 0 0 2.25Z" />
+                            </svg>
+                            <span class="flex-1 ms-3 whitespace-nowrap">My
+                                Accounts</span>
+                        </a>
+                    </li>
+
+                    <li>
+                        <button type="button"
+                            class="flex items-center w-full p-2 text-gray-900 transition duration-75 rounded-lg group hover:bg-gray-100"
+                            aria-controls="transfers_dropdown" data-collapse-toggle="transfers_dropdown">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"
+                                class="w-5 h-5 text-gray-600 transition duration-75 shrink-0 group-hover:text-gray-900">
+                                <path fill-rule="evenodd"
+                                    d="M15.97 2.47a.75.75 0 0 1 1.06 0l4.5 4.5a.75.75 0 0 1 0 1.06l-4.5 4.5a.75.75 0 1 1-1.06-1.06l3.22-3.22H7.5a.75.75 0 0 1 0-1.5h11.69l-3.22-3.22a.75.75 0 0 1 0-1.06Zm-7.94 9a.75.75 0 0 1 0 1.06l-3.22 3.22H16.5a.75.75 0 0 1 0 1.5H4.81l3.22 3.22a.75.75 0 1 1-1.06 1.06l-4.5-4.5a.75.75 0 0 1 0-1.06l4.5-4.5a.75.75 0 0 1 1.06 0Z"
+                                    clip-rule="evenodd" />
+                            </svg>
+
+                            <span class="flex-1 text-left ms-3 rtl:text-right whitespace-nowrap">Transfers</span>
+                            <i data-lucide="chevron-down"
+                                class="w-5 h-5 text-gray-600 transition duration-75 shrink-0 group-hover:text-gray-900"></i>
+                        </button>
+
+                        <ul id="transfers_dropdown" class="hidden py-2 space-y-2">
+                            <li>
+                                <a href="transfer_to_my_account.html"
+                                    class="flex items-center w-full p-2 pl-10 text-gray-900 transition duration-75 rounded-lg group hover:bg-gray-100">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"
+                                        class="w-5 h-5 text-gray-500 transition duration-75 shrink-0 group-hover:text-gray-900">
+                                        <path fill-rule="evenodd"
+                                            d="M3.74 3.749a.75.75 0 0 1 .75.75V15h13.938l-2.47-2.47a.75.75 0 0 1 1.061-1.06l3.75 3.75a.75.75 0 0 1 0 1.06l-3.75 3.75a.75.75 0 0 1-1.06-1.06l2.47-2.47H3.738a.75.75 0 0 1-.75-.75V4.5a.75.75 0 0 1 .75-.751Z"
+                                            clip-rule="evenodd" />
+                                    </svg>
+
+                                    <span class="flex-1 text-left ms-2 rtl:text-right whitespace-nowrap">To
+                                        My Account</span>
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="transfer_to_suntrust.html"
+                                    class="flex items-center w-full p-2 pl-10 text-gray-900 transition duration-75 rounded-lg group hover:bg-gray-100">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"
+                                        class="w-5 h-5 text-gray-500 transition duration-75 shrink-0 group-hover:text-gray-900">
+                                        <path fill-rule="evenodd"
+                                            d="M3.74 3.749a.75.75 0 0 1 .75.75V15h13.938l-2.47-2.47a.75.75 0 0 1 1.061-1.06l3.75 3.75a.75.75 0 0 1 0 1.06l-3.75 3.75a.75.75 0 0 1-1.06-1.06l2.47-2.47H3.738a.75.75 0 0 1-.75-.75V4.5a.75.75 0 0 1 .75-.751Z"
+                                            clip-rule="evenodd" />
+                                    </svg>
+
+                                    <span class="flex-1 text-left ms-2 rtl:text-right whitespace-nowrap">To
+                                        SunTrust Account</span>
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="transfer_to_other_banks.html"
+                                    class="flex items-center w-full p-2 pl-10 text-gray-900 transition duration-75 rounded-lg group hover:bg-gray-100">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"
+                                        class="w-5 h-5 text-gray-500 transition duration-75 shrink-0 group-hover:text-gray-900">
+                                        <path fill-rule="evenodd"
+                                            d="M3.74 3.749a.75.75 0 0 1 .75.75V15h13.938l-2.47-2.47a.75.75 0 0 1 1.061-1.06l3.75 3.75a.75.75 0 0 1 0 1.06l-3.75 3.75a.75.75 0 0 1-1.06-1.06l2.47-2.47H3.738a.75.75 0 0 1-.75-.75V4.5a.75.75 0 0 1 .75-.751Z"
+                                            clip-rule="evenodd" />
+                                    </svg>
+
+                                    <span class="flex-1 text-left ms-2 rtl:text-right whitespace-nowrap">To
+                                        Other Banks</span>
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="scheduled_transfers.html"
+                                    class="flex items-center w-full p-2 pl-10 text-gray-900 transition duration-75 rounded-lg group hover:bg-gray-100">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"
+                                        class="w-5 h-5 text-gray-500 transition duration-75 shrink-0 group-hover:text-gray-900">
+                                        <path fill-rule="evenodd"
+                                            d="M3.74 3.749a.75.75 0 0 1 .75.75V15h13.938l-2.47-2.47a.75.75 0 0 1 1.061-1.06l3.75 3.75a.75.75 0 0 1 0 1.06l-3.75 3.75a.75.75 0 0 1-1.06-1.06l2.47-2.47H3.738a.75.75 0 0 1-.75-.75V4.5a.75.75 0 0 1 .75-.751Z"
+                                            clip-rule="evenodd" />
+                                    </svg>
+
+                                    <span class="flex-1 text-left ms-2 rtl:text-right whitespace-nowrap">Scheduled
+                                        Transfers</span>
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="multiple_transfer.html"
+                                    class="flex items-center w-full p-2 pl-10 text-gray-900 transition duration-75 rounded-lg group hover:bg-gray-100">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"
+                                        class="w-5 h-5 text-gray-500 transition duration-75 shrink-0 group-hover:text-gray-900">
+                                        <path fill-rule="evenodd"
+                                            d="M3.74 3.749a.75.75 0 0 1 .75.75V15h13.938l-2.47-2.47a.75.75 0 0 1 1.061-1.06l3.75 3.75a.75.75 0 0 1 0 1.06l-3.75 3.75a.75.75 0 0 1-1.06-1.06l2.47-2.47H3.738a.75.75 0 0 1-.75-.75V4.5a.75.75 0 0 1 .75-.751Z"
+                                            clip-rule="evenodd" />
+                                    </svg>
+
+                                    <span class="flex-1 text-left ms-2 rtl:text-right whitespace-nowrap">Multiple
+                                        Transfers</span>
+                                </a>
+                            </li>
+                        </ul>
+                    </li>
+
+                    <li>
+                        <a href="transaction_history.html"
+                            class="flex items-center w-full p-2 text-gray-900 transition duration-75 rounded-lg group hover:bg-gray-100">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"
+                                class="w-5 h-5 text-gray-600 transition duration-75 shrink-0 group-hover:text-gray-900">
+                                <path fill-rule="evenodd"
+                                    d="M12 2.25c-5.385 0-9.75 4.365-9.75 9.75s4.365 9.75 9.75 9.75 9.75-4.365 9.75-9.75S17.385 2.25 12 2.25ZM12.75 6a.75.75 0 0 0-1.5 0v6c0 .414.336.75.75.75h4.5a.75.75 0 0 0 0-1.5h-3.75V6Z"
+                                    clip-rule="evenodd" />
+                            </svg>
+
+                            <span class="flex-1 ms-3 whitespace-nowrap">Transaction
+                                History</span>
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="beneficiaries.html"
+                            class="flex items-center w-full p-2 text-gray-900 transition duration-75 rounded-lg group hover:bg-gray-100">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"
+                                class="w-5 h-5 text-gray-600 transition duration-75 shrink-0 group-hover:text-gray-900">
+                                <path fill-rule="evenodd"
+                                    d="M8.25 6.75a3.75 3.75 0 1 1 7.5 0 3.75 3.75 0 0 1-7.5 0ZM15.75 9.75a3 3 0 1 1 6 0 3 3 0 0 1-6 0ZM2.25 9.75a3 3 0 1 1 6 0 3 3 0 0 1-6 0ZM6.31 15.117A6.745 6.745 0 0 1 12 12a6.745 6.745 0 0 1 6.709 7.498.75.75 0 0 1-.372.568A12.696 12.696 0 0 1 12 21.75c-2.305 0-4.47-.612-6.337-1.684a.75.75 0 0 1-.372-.568 6.787 6.787 0 0 1 1.019-4.38Z"
+                                    clip-rule="evenodd" />
+                                <path
+                                    d="M5.082 14.254a8.287 8.287 0 0 0-1.308 5.135 9.687 9.687 0 0 1-1.764-.44l-.115-.04a.563.563 0 0 1-.373-.487l-.01-.121a3.75 3.75 0 0 1 3.57-4.047ZM20.226 19.389a8.287 8.287 0 0 0-1.308-5.135 3.75 3.75 0 0 1 3.57 4.047l-.01.121a.563.563 0 0 1-.373.486l-.115.04c-.567.2-1.156.349-1.764.441Z" />
+                            </svg>
+
+                            <span class="flex-1 ms-3 whitespace-nowrap">Beneficiaries</span>
+                        </a>
+                    </li>
+
+                    <li>
+                        <button type="button"
+                            class="flex items-center w-full p-2 text-gray-900 transition duration-75 rounded-lg group hover:bg-gray-100"
+                            aria-controls="savings_dropdown" data-collapse-toggle="savings_dropdown">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"
+                                class="w-5 h-5 text-gray-600 transition duration-75 shrink-0 group-hover:text-gray-900">
+                                <path
+                                    d="M2.273 5.625A4.483 4.483 0 0 1 5.25 4.5h13.5c1.141 0 2.183.425 2.977 1.125A3 3 0 0 0 18.75 3H5.25a3 3 0 0 0-2.977 2.625ZM2.273 8.625A4.483 4.483 0 0 1 5.25 7.5h13.5c1.141 0 2.183.425 2.977 1.125A3 3 0 0 0 18.75 6H5.25a3 3 0 0 0-2.977 2.625ZM5.25 9a3 3 0 0 0-3 3v6a3 3 0 0 0 3 3h13.5a3 3 0 0 0 3-3v-6a3 3 0 0 0-3-3H15a.75.75 0 0 0-.75.75 2.25 2.25 0 0 1-4.5 0A.75.75 0 0 0 9 9H5.25Z" />
+                            </svg>
+
+                            <span class="flex-1 text-left ms-3 rtl:text-right whitespace-nowrap">Target
+                                Savings</span>
+                            <i data-lucide="chevron-down"
+                                class="w-5 h-5 text-gray-600 transition duration-75 shrink-0 group-hover:text-gray-900"></i>
+                        </button>
+
+                        <ul id="savings_dropdown" class="hidden py-2 space-y-2">
+                            <li>
+                                <a href="group_savings.html"
+                                    class="flex items-center w-full p-2 pl-10 text-gray-900 transition duration-75 rounded-lg group hover:bg-gray-100">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"
+                                        class="w-5 h-5 text-gray-600 transition duration-75 shrink-0 group-hover:text-gray-900">
+                                        <path fill-rule="evenodd"
+                                            d="M3.74 3.749a.75.75 0 0 1 .75.75V15h13.938l-2.47-2.47a.75.75 0 0 1 1.061-1.06l3.75 3.75a.75.75 0 0 1 0 1.06l-3.75 3.75a.75.75 0 0 1-1.06-1.06l2.47-2.47H3.738a.75.75 0 0 1-.75-.75V4.5a.75.75 0 0 1 .75-.751Z"
+                                            clip-rule="evenodd" />
+                                    </svg>
+
+                                    <span class="flex-1 text-left ms-2 rtl:text-right whitespace-nowrap">Group
+                                        Savings</span>
+                                </a>
+                            </li>
+                        </ul>
+                    </li>
+
+                    <li>
+                        <button type="button"
+                            class="flex items-center w-full p-2 text-gray-900 transition duration-75 rounded-lg group hover:bg-gray-100"
+                            aria-controls="bills_dropdown" data-collapse-toggle="bills_dropdown">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"
+                                class="w-5 h-5 text-gray-600 transition duration-75 shrink-0 group-hover:text-gray-900">
+                                <path fill-rule="evenodd"
+                                    d="M5.625 1.5H9a3.75 3.75 0 0 1 3.75 3.75v1.875c0 1.036.84 1.875 1.875 1.875H16.5a3.75 3.75 0 0 1 3.75 3.75v7.875c0 1.035-.84 1.875-1.875 1.875H5.625a1.875 1.875 0 0 1-1.875-1.875V3.375c0-1.036.84-1.875 1.875-1.875ZM9.75 17.25a.75.75 0 0 0-1.5 0V18a.75.75 0 0 0 1.5 0v-.75Zm2.25-3a.75.75 0 0 1 .75.75v3a.75.75 0 0 1-1.5 0v-3a.75.75 0 0 1 .75-.75Zm3.75-1.5a.75.75 0 0 0-1.5 0V18a.75.75 0 0 0 1.5 0v-5.25Z"
+                                    clip-rule="evenodd" />
+                                <path
+                                    d="M14.25 5.25a5.23 5.23 0 0 0-1.279-3.434 9.768 9.768 0 0 1 6.963 6.963A5.23 5.23 0 0 0 16.5 7.5h-1.875a.375.375 0 0 1-.375-.375V5.25Z" />
+                            </svg>
+
+                            <span class="flex-1 text-left ms-3 rtl:text-right whitespace-nowrap">Bills
+                                Payment</span>
+                            <i data-lucide="chevron-down"
+                                class="w-5 h-5 text-gray-600  transition duration-75 shrink-0 group-hover:text-gray-900"></i>
+                        </button>
+
+
+                        <ul id="bills_dropdown" class="hidden py-2 space-y-2">
+                            <li>
+                                <a href="pay_bills.html"
+                                    class="flex items-center w-full p-2 pl-10 text-gray-900 transition duration-75 rounded-lg group hover:bg-gray-100">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"
+                                        class="w-5 h-5 text-gray-600 transition duration-75 shrink-0 group-hover:text-gray-900">
+                                        <path fill-rule="evenodd"
+                                            d="M3.74 3.749a.75.75 0 0 1 .75.75V15h13.938l-2.47-2.47a.75.75 0 0 1 1.061-1.06l3.75 3.75a.75.75 0 0 1 0 1.06l-3.75 3.75a.75.75 0 0 1-1.06-1.06l2.47-2.47H3.738a.75.75 0 0 1-.75-.75V4.5a.75.75 0 0 1 .75-.751Z"
+                                            clip-rule="evenodd" />
+                                    </svg>
+
+                                    <span class="flex-1 text-left ms-2 rtl:text-right whitespace-nowrap">Pay
+                                        Now</span>
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="bills_history.html"
+                                    class="flex items-center w-full p-2 pl-10 text-gray-900 transition duration-75 rounded-lg group hover:bg-gray-100">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"
+                                        class="w-5 h-5 text-gray-600 transition duration-75 shrink-0 group-hover:text-gray-900">
+                                        <path fill-rule="evenodd"
+                                            d="M3.74 3.749a.75.75 0 0 1 .75.75V15h13.938l-2.47-2.47a.75.75 0 0 1 1.061-1.06l3.75 3.75a.75.75 0 0 1 0 1.06l-3.75 3.75a.75.75 0 0 1-1.06-1.06l2.47-2.47H3.738a.75.75 0 0 1-.75-.75V4.5a.75.75 0 0 1 .75-.751Z"
+                                            clip-rule="evenodd" />
+                                    </svg>
+
+                                    <span class="flex-1 text-left ms-2 rtl:text-right whitespace-nowrap">History</span>
+                                </a>
+                            </li>
+                        </ul>
+                    </li>
+
+                    <li>
+                        <button type="button"
+                            class="flex items-center w-full p-2 text-gray-900 transition duration-75 rounded-lg group hover:bg-gray-100"
+                            aria-controls="cards_dropdown" data-collapse-toggle="cards_dropdown">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"
+                                class="w-5 h-5 text-gray-600 transition duration-75 shrink-0 group-hover:text-gray-900">
+                                <path d="M4.5 3.75a3 3 0 0 0-3 3v.75h21v-.75a3 3 0 0 0-3-3h-15Z" />
+                                <path fill-rule="evenodd"
+                                    d="M22.5 9.75h-21v7.5a3 3 0 0 0 3 3h15a3 3 0 0 0 3-3v-7.5Zm-18 3.75a.75.75 0 0 1 .75-.75h6a.75.75 0 0 1 0 1.5h-6a.75.75 0 0 1-.75-.75Zm.75 2.25a.75.75 0 0 0 0 1.5h3a.75.75 0 0 0 0-1.5h-3Z"
+                                    clip-rule="evenodd" />
+                            </svg>
+
+                            <span class="flex-1 text-left ms-3 rtl:text-right whitespace-nowrap">Cards</span>
+                            <i data-lucide="chevron-down"
+                                class="w-5 h-5 text-gray-600 transition duration-75 shrink-0 group-hover:text-gray-900"></i>
+                        </button>
+
+                        <ul id="cards_dropdown" class="hidden py-2 space-y-2">
+                            <li>
+                                <a href="physical_cards.html"
+                                    class="flex items-center w-full p-2 pl-10 text-gray-900 transition duration-75 rounded-lg group hover:bg-gray-100">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"
+                                        class="w-5 h-5 text-gray-600 transition duration-75 shrink-0 group-hover:text-gray-900">
+                                        <path fill-rule="evenodd"
+                                            d="M3.74 3.749a.75.75 0 0 1 .75.75V15h13.938l-2.47-2.47a.75.75 0 0 1 1.061-1.06l3.75 3.75a.75.75 0 0 1 0 1.06l-3.75 3.75a.75.75 0 0 1-1.06-1.06l2.47-2.47H3.738a.75.75 0 0 1-.75-.75V4.5a.75.75 0 0 1 .75-.751Z"
+                                            clip-rule="evenodd" />
+                                    </svg>
+
+                                    <span class="flex-1 text-left ms-2 rtl:text-right whitespace-nowrap">Physical
+                                        Cards</span>
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="virtual_cards.html"
+                                    class="flex items-center w-full p-2 pl-10 text-gray-900 transition duration-75 rounded-lg group hover:bg-gray-100">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"
+                                        class="w-5 h-5 text-gray-600 transition duration-75 shrink-0 group-hover:text-gray-900">
+                                        <path fill-rule="evenodd"
+                                            d="M3.74 3.749a.75.75 0 0 1 .75.75V15h13.938l-2.47-2.47a.75.75 0 0 1 1.061-1.06l3.75 3.75a.75.75 0 0 1 0 1.06l-3.75 3.75a.75.75 0 0 1-1.06-1.06l2.47-2.47H3.738a.75.75 0 0 1-.75-.75V4.5a.75.75 0 0 1 .75-.751Z"
+                                            clip-rule="evenodd" />
+                                    </svg>
+
+                                    <span class="flex-1 text-left ms-2 rtl:text-right whitespace-nowrap">Virtual
+                                        Cards</span>
+                                </a>
+                            </li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+
+
+            <!-- BOTTOM SECTION -->
+            <div class="space-y-2 text-sm font-medium">
+                <div id="dropdown-cta" class="p-4 mb-4 tracking-tight bg-green-100 border border-green-200 rounded-lg"
+                    role="alert">
+                    <div class="flex items-center mb-3">
+                        <span
+                            class="px-4 py-1 text-xs font-semibold text-white bg-gray-800 border border-gray-300 rounded-md me-2">Last
+                            Login</span>
+                    </div>
+
+                    <div class="flex flex-col text-xs">
+                        <div class="flex mb-2">
+                            <label class="font-semibold me-2">Date:</label>
+                            <label class>Tuesday, 22 April, 2025.</label>
+                        </div>
+
+                        <div class="flex">
+                            <label class="font-semibold me-2">Time:</label>
+                            <label class>14:02:24 WAT</label>
+                        </div>
+                    </div>
+                </div>
+
+                <ul class="space-y-2 text-sm font-medium">
+                    <li>
+                        <a href="settings.html"
+                            class="active_sidebar_page flex items-center w-full p-2.5 text-white font-normal rounded-md shadow-md transition-all duration-300">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"
+                                class="w-5 h-5 text-white transition duration-75">
+                                <path fill-rule="evenodd"
+                                    d="M11.078 2.25c-.917 0-1.699.663-1.85 1.567L9.05 4.889c-.02.12-.115.26-.297.348a7.493 7.493 0 0 0-.986.57c-.166.115-.334.126-.45.083L6.3 5.508a1.875 1.875 0 0 0-2.282.819l-.922 1.597a1.875 1.875 0 0 0 .432 2.385l.84.692c.095.078.17.229.154.43a7.598 7.598 0 0 0 0 1.139c.015.2-.059.352-.153.43l-.841.692a1.875 1.875 0 0 0-.432 2.385l.922 1.597a1.875 1.875 0 0 0 2.282.818l1.019-.382c.115-.043.283-.031.45.082.312.214.641.405.985.57.182.088.277.228.297.35l.178 1.071c.151.904.933 1.567 1.85 1.567h1.844c.916 0 1.699-.663 1.85-1.567l.178-1.072c.02-.12.114-.26.297-.349.344-.165.673-.356.985-.57.167-.114.335-.125.45-.082l1.02.382a1.875 1.875 0 0 0 2.28-.819l.923-1.597a1.875 1.875 0 0 0-.432-2.385l-.84-.692c-.095-.078-.17-.229-.154-.43a7.614 7.614 0 0 0 0-1.139c-.016-.2.059-.352.153-.43l.84-.692c.708-.582.891-1.59.433-2.385l-.922-1.597a1.875 1.875 0 0 0-2.282-.818l-1.02.382c-.114.043-.282.031-.449-.083a7.49 7.49 0 0 0-.985-.57c-.183-.087-.277-.227-.297-.348l-.179-1.072a1.875 1.875 0 0 0-1.85-1.567h-1.843ZM12 15.75a3.75 3.75 0 1 0 0-7.5 3.75 3.75 0 0 0 0 7.5Z"
+                                    clip-rule="evenodd" />
+                            </svg>
+
+                            <span class="flex-1 ms-3 whitespace-nowrap">Settings</span>
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="login.html"
+                            class="flex items-center p-2 text-red-600 rounded-lg hover:bg-red-100 group">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"
+                                class="w-5 h-5 text-red-500 transition duration-75 shrink-0 group-hover:text-red-900">
+                                <path fill-rule="evenodd"
+                                    d="M7.5 3.75A1.5 1.5 0 0 0 6 5.25v13.5a1.5 1.5 0 0 0 1.5 1.5h6a1.5 1.5 0 0 0 1.5-1.5V15a.75.75 0 0 1 1.5 0v3.75a3 3 0 0 1-3 3h-6a3 3 0 0 1-3-3V5.25a3 3 0 0 1 3-3h6a3 3 0 0 1 3 3V9A.75.75 0 0 1 15 9V5.25a1.5 1.5 0 0 0-1.5-1.5h-6Zm5.03 4.72a.75.75 0 0 1 0 1.06l-1.72 1.72h10.94a.75.75 0 0 1 0 1.5H10.81l1.72 1.72a.75.75 0 1 1-1.06 1.06l-3-3a.75.75 0 0 1 0-1.06l3-3a.75.75 0 0 1 1.06 0Z"
+                                    clip-rule="evenodd" />
+                            </svg>
+
+                            <span class="flex-1 ms-3 whitespace-nowrap">Logout</span>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </aside>
+
+    <div class="gap-4 lg:ml-64 bg-gray-50">
+
+        <!-- Page Header  -->
+        <div class="flex items-start justify-between px-8 py-4 mb-12">
+            <!-- Page Title  -->
+            <div class="flex flex-col">
+                <label class="text-xl font-semibold text-gray-900">Settings</label>
+                <label class="text-xs font-normal">
+                    Access and manage essential settings including security, notifications, account preferences, and
+                    linked services.
+                </label>
+            </div>
+
+
+            <!-- Page Actions  -->
+            <div class="flex items-center gap-4">
+                <!-- Notifications Button  -->
+                <div class="notifications_button_container">
+                    <button id="notification_button" data-dropdown-toggle="notification_dropdown_toggle"
+                        class="relative inline-flex items-center text-sm font-medium text-center text-gray-500 hover:text-gray-900 focus:outline-none"
+                        type="button">
+                        <svg class="w-5 h-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="currentColor"
+                            viewBox="0 0 14 20">
+                            <path
+                                d="M12.133 10.632v-1.8A5.406 5.406 0 0 0 7.979 3.57.946.946 0 0 0 8 3.464V1.1a1 1 0 0 0-2 0v2.364a.946.946 0 0 0 .021.106 5.406 5.406 0 0 0-4.154 5.262v1.8C1.867 13.018 0 13.614 0 14.807 0 15.4 0 16 .538 16h12.924C14 16 14 15.4 14 14.807c0-1.193-1.867-1.789-1.867-4.175ZM3.823 17a3.453 3.453 0 0 0 6.354 0H3.823Z" />
+                        </svg>
+
+                        <div
+                            class="absolute block w-3 h-3 bg-red-500 border-2 border-white rounded-full -top-0.5 start-2.5">
+                        </div>
+                    </button>
+
+                    <!-- Dropdown menu -->
+                    <div id="notification_dropdown_toggle"
+                        class="z-20 hidden w-full max-w-sm bg-white divide-y divide-gray-100 rounded-lg shadow-sm"
+                        aria-labelledby="notification_button">
+                        <div class="block p-4 font-medium text-center text-gray-700 bg-gray-200 rounded-t-lg">
+                            Notifications
+                        </div>
+
+                        <div class="divide-y divide-gray-100">
+                            <a href="#" class="flex px-4 py-3 hover:bg-gray-100">
+                                <div class="flex items-start">
+                                    <div class="flex items-center p-2 bg-green-100 border border-green-700 rounded-md">
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"
+                                            class="w-4 h-4 text-green-700">
+                                            <path fill-rule="evenodd"
+                                                d="M15.97 2.47a.75.75 0 0 1 1.06 0l4.5 4.5a.75.75 0 0 1 0 1.06l-4.5 4.5a.75.75 0 1 1-1.06-1.06l3.22-3.22H7.5a.75.75 0 0 1 0-1.5h11.69l-3.22-3.22a.75.75 0 0 1 0-1.06Zm-7.94 9a.75.75 0 0 1 0 1.06l-3.22 3.22H16.5a.75.75 0 0 1 0 1.5H4.81l3.22 3.22a.75.75 0 1 1-1.06 1.06l-4.5-4.5a.75.75 0 0 1 0-1.06l4.5-4.5a.75.75 0 0 1 1.06 0Z"
+                                                clip-rule="evenodd" />
+                                        </svg>
+                                    </div>
+
+                                    <div class="flex flex-col">
+                                        <div class="w-full ps-3">
+                                            <div class="text-gray-700 text-sm mb-1.5">
+                                                You have received
+                                                <span class="font-semibold text-gray-900">&#8358;45,000.00</span>
+                                                from
+                                                <span class="font-semibold text-gray-900">James
+                                                    Majekodunmi</span>
+                                            </div>
+
+                                            <div class="flex gap-2 text-xs text-gray-600">
+                                                <div class="text-xs text-gray-600">25/02/2023</div>
+                                                <div class="text-xs text-gray-900">-</div>
+                                                <div class="text-xs text-gray-600">17:59pm</div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </a>
+
+                            <a href="#" class="flex px-4 py-3 hover:bg-gray-100">
+                                <div class="flex items-start">
+                                    <div class="flex items-center p-2 bg-green-100 border border-green-700 rounded-md">
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"
+                                            class="w-4 h-4 text-green-700">
+                                            <path d="M10.5 18.75a.75.75 0 0 0 0 1.5h3a.75.75 0 0 0 0-1.5h-3Z" />
+                                            <path fill-rule="evenodd"
+                                                d="M8.625.75A3.375 3.375 0 0 0 5.25 4.125v15.75a3.375 3.375 0 0 0 3.375 3.375h6.75a3.375 3.375 0 0 0 3.375-3.375V4.125A3.375 3.375 0 0 0 15.375.75h-6.75ZM7.5 4.125C7.5 3.504 8.004 3 8.625 3H9.75v.375c0 .621.504 1.125 1.125 1.125h2.25c.621 0 1.125-.504 1.125-1.125V3h1.125c.621 0 1.125.504 1.125 1.125v15.75c0 .621-.504 1.125-1.125 1.125h-6.75A1.125 1.125 0 0 1 7.5 19.875V4.125Z"
+                                                clip-rule="evenodd" />
+                                        </svg>
+                                    </div>
+
+                                    <div class="flex flex-col">
+                                        <div class="w-full ps-3">
+                                            <div class="text-gray-600 text-sm mb-1.5">
+                                                You have received
+                                                <span class="font-semibold text-gray-900">&#8358;45,000.00</span>
+                                                from
+                                                <span class="font-semibold text-gray-900">James
+                                                    Majekodunmi</span>
+                                            </div>
+
+                                            <div class="flex gap-2 text-xs text-gray-600">
+                                                <div class="text-xs text-gray-600">25/02/2023</div>
+                                                <div class="text-xs text-gray-900">-</div>
+                                                <div class="text-xs text-gray-600">17:59pm</div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+
+                        <a href="#"
+                            class="block py-2 text-sm font-medium text-center text-gray-900 rounded-b-lg bg-gray-50 hover:bg-gray-100">
+                            <div class="inline-flex items-center">
+                                <svg class="w-4 h-4 text-gray-500 me-2" aria-hidden="true"
+                                    xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 20 14">
+                                    <path
+                                        d="M10 0C4.612 0 0 5.336 0 7c0 1.742 3.546 7 10 7 6.454 0 10-5.258 10-7 0-1.664-4.612-7-10-7Zm0 10a3 3 0 1 1 0-6 3 3 0 0 1 0 6Z" />
+                                </svg>
+                                View all
+                            </div>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Profile Button  -->
+                <div class="profile_button_container">
+                    <button id="profile_image" data-dropdown-toggle="profile_image_avatar"
+                        class="flex items-center justify-center w-8 h-8 font-medium text-white bg-green-900 rounded-full md:me-0 focus:ring-4 focus:ring-gray-300"
+                        type="button">
+                        <span class="sr-only">Open user menu</span>
+                        <span class="text-xs tracking-wider">EG</span>
+                    </button>
+
+                    <!-- Profile Dropdown Menu -->
+                    <div id="profile_image_avatar"
+                        class="z-10 hidden bg-white divide-y divide-gray-100 rounded-lg shadow-sm w-44">
+                        <div class="px-4 py-3 text-gray-900">
+                            <div class="text-sm font-semibold truncate">
+                                Enoobong George
+                            </div>
+                            <div class="text-xs font-normal truncate">22434818462</div>
+                        </div>
+
+                        <ul class="py-2 text-sm text-gray-700" aria-labelledby="profile_image">
+                            <li>
+                                <a href="dashboard.html" class="block px-4 py-2 hover:bg-gray-100">Dashboard</a>
+                            </li>
+                            <li>
+                                <a href="#" class="block px-4 py-2 hover:bg-gray-100">Notifications</a>
+                            </li>
+                        </ul>
+                        <div class="py-2">
+                            <a href="login.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Sign
+                                out</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+
+        <!-- Main Content  -->
+        <div class="px-8">
+
+            <!-- Settings Tabs -->
+            <div class="relative sm:rounded-lg mb-12">
+                <div class="mb-4 border-b-2 border-gray-300">
+                    <ul class="flex flex-wrap -mb-px text-sm font-medium text-center" id="default-tab"
+                        data-tabs-toggle="#default-tab-content" role="tablist">
+
+                        <li class="me-2" role="presentation">
+                            <button
+                                class="inline-flex items-center justify-center p-4 border-b-2 rounded-t-lg hover:text-gray-600 hover:border-gray-300 group text-blue-600 border-blue-600 active group"
+                                id="transactions-tab" data-tabs-target="#transactions" type="button" role="tab"
+                                aria-controls="transactions" aria-selected="false">
+
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"
+                                    stroke-width="1.5" stroke="currentColor" class="me-2 w-4 h-4">
+                                    <path stroke-linecap="round" stroke-linejoin="round"
+                                        d="M2.25 8.25h19.5M2.25 9h19.5m-16.5 5.25h6m-6 2.25h3m-3.75 3h15a2.25 2.25 0 0 0 2.25-2.25V6.75A2.25 2.25 0 0 0 19.5 4.5h-15a2.25 2.25 0 0 0-2.25 2.25v10.5A2.25 2.25 0 0 0 4.5 19.5Z" />
+                                </svg>
+
+                                Transactions
+                            </button>
+                        </li>
+
+
+                        <li class="me-2" role="presentation">
+                            <button
+                                class="inline-flex items-center justify-center p-4 border-b-2 rounded-t-lg hover:text-gray-600 hover:border-gray-300 group text-blue-600 border-blue-600 active group"
+                                id="login-tab" data-tabs-target="#login" type="button" role="tab" aria-controls="login"
+                                aria-selected="false">
+
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"
+                                    stroke-width="1.5" stroke="currentColor" class="me-2 w-4 h-4">
+                                    <path stroke-linecap="round" stroke-linejoin="round"
+                                        d="M16.5 10.5V6.75a4.5 4.5 0 1 0-9 0v3.75m-.75 11.25h10.5a2.25 2.25 0 0 0 2.25-2.25v-6.75a2.25 2.25 0 0 0-2.25-2.25H6.75a2.25 2.25 0 0 0-2.25 2.25v6.75a2.25 2.25 0 0 0 2.25 2.25Z" />
+                                </svg>
+
+                                Login
+                            </button>
+                        </li>
+
+
+                        <li class="me-2" role="presentation">
+                            <button
+                                class="inline-flex items-center justify-center p-4 border-b-2 rounded-t-lg hover:text-gray-600 hover:border-gray-300 group text-blue-600 border-blue-600 active group"
+                                id="help_and_support-tab" data-tabs-target="#help_and_support" type="button" role="tab"
+                                aria-controls="help_and_support" aria-selected="false">
+
+                                <i data-lucide="headset" class="me-2 w-4 h-4 "></i>
+
+                                Help & Support
+                            </button>
+                        </li>
+
+                        <li class="me-2" role="presentation">
+                            <button
+                                class="inline-flex items-center justify-center p-4 border-b-2 rounded-t-lg hover:text-gray-600 hover:border-gray-300 group text-blue-600 border-blue-600 active group"
+                                id="legal-tab" data-tabs-target="#legal" type="button" role="tab" aria-controls="legal"
+                                aria-selected="false">
+
+                                <i data-lucide="scale" class="me-2 w-4 h-4 "></i>
+
+                                Legal
+                            </button>
+                        </li>
+                    </ul>
+                </div>
+
+
+                <!-- Tab Contents  -->
+                <div id="default-tab-content">
+
+                    <!-- Transaction Settings Tab -->
+                    <div class="hidden rounded-lg bg-gray-50" id="transactions" role="tabpanel"
+                        aria-labelledby="transactions-tab">
+
+                        <!-- Transaction Limit Section -->
+                        <div class="grid grid-cols-1 md:grid-cols-1 lg:grid-cols-3 gap-4 mb-12 p-4 bg-white rounded-lg">
+
+                            <!-- Section Title -->
+                            <div class="col-span-1 flex flex-col overflow-x-auto mb-4">
+                                <label class="font-semibold text-md mb-1">Transaction Limit</label>
+                                <label class="max-w-xs font-normal text-xs text-gray-500 mb-4">
+                                    Set the maximum amount allowed per transaction to help manage your spending and
+                                    improve account security.
+                                </label>
+                            </div>
+
+
+                            <div class="col-span-2 flex justify-between">
+                                <form class="w-full">
+
+                                    <!-- Amount Header -->
+                                    <div class="mb-8 rounded-lg">
+                                        <div class="grid grid-cols-1 gap-4 md:grid-cols-1 lg:grid-cols-1">
+                                            <div
+                                                class="border border-green-200 rounded-lg shadow-sm amount_card_gradient amount_card amount_card_content">
+                                                <div class="flex flex-wrap justify-between p-6">
+                                                    <div class="flex flex-col mb-4">
+                                                        <button class="flex mb-8" type="button">
+                                                            <label
+                                                                class="flex items-center gap-2 px-3 py-1 text-sm font-semibold secondary_color_badges rounded-full">
+                                                                <label class>0002638989</label>
+                                                                <span> <i data-lucide="copy" class="w-3 h-3"></i>
+                                                                </span>
+                                                            </label>
+                                                        </button>
+
+                                                        <div class="flex flex-col mb-4 lg:mb-0 md:mb-0">
+                                                            <label
+                                                                class="text-sm font-normal tracking-tight text-white">Savings
+                                                                Account</label>
+                                                            <div class="text-3xl font-bold tracking-tight text-white">
+                                                                <div class="flex items-center">
+                                                                    <span
+                                                                        class="text-white">&#8358;</span>341,000,250<span
+                                                                        class="text-sm text-gray-200">.00</span>
+
+                                                                    <span>
+                                                                        <svg xmlns="http://www.w3.org/2000/svg"
+                                                                            viewBox="0 0 24 24" fill="currentColor"
+                                                                            class="w-5 h-5 ml-3">
+                                                                            <path
+                                                                                d="M3.53 2.47a.75.75 0 0 0-1.06 1.06l18 18a.75.75 0 1 0 1.06-1.06l-18-18ZM22.676 12.553a11.249 11.249 0 0 1-2.631 4.31l-3.099-3.099a5.25 5.25 0 0 0-6.71-6.71L7.759 4.577a11.217 11.217 0 0 1 4.242-.827c4.97 0 9.185 3.223 10.675 7.69.12.362.12.752 0 1.113Z" />
+                                                                            <path
+                                                                                d="M15.75 12c0 .18-.013.357-.037.53l-4.244-4.243A3.75 3.75 0 0 1 15.75 12ZM12.53 15.713l-4.243-4.244a3.75 3.75 0 0 0 4.244 4.243Z" />
+                                                                            <path
+                                                                                d="M6.75 12c0-.619.107-1.213.304-1.764l-3.1-3.1a11.25 11.25 0 0 0-2.63 4.31c-.12.362-.12.752 0 1.114 1.489 4.467 5.704 7.69 10.675 7.69 1.5 0 2.933-.294 4.242-.827l-2.477-2.477A5.25 5.25 0 0 1 6.75 12Z" />
+                                                                        </svg>
+                                                                    </span>
+                                                                </div>
+
+                                                            </div>
+                                                        </div>
+                                                    </div>
+
+                                                    <div class="flex card-right-side">
+                                                        <div class="acct_dropdown">
+                                                            <button id="dropdownSelectAcctButton"
+                                                                data-dropdown-toggle="dropdownSelectAcct"
+                                                                class="inline-flex items-center font-semibold secondary_color_badges rounded-lg text-sm px-4 py-2.5"
+                                                                type="button">
+                                                                Choose an Account
+                                                                <svg class="w-3 h-3 ms-3" aria-hidden="true"
+                                                                    xmlns="http://www.w3.org/2000/svg" fill="none"
+                                                                    viewBox="0 0 10 6">
+                                                                    <path stroke="currentColor" stroke-linecap="round"
+                                                                        stroke-linejoin="round" stroke-width="2"
+                                                                        d="m1 1 4 4 4-4" />
+                                                                </svg>
+                                                            </button>
+
+                                                            <!-- Dropdown menu -->
+                                                            <div id="dropdownSelectAcct"
+                                                                class="z-10 hidden bg-white divide-y divide-gray-100 rounded-lg shadow w-fit"
+                                                                data-popper-reference-hidden data-popper-escaped
+                                                                data-popper-placement="top"
+                                                                style="position: absolute; inset: auto auto 0px 0px; margin: 0px; transform: translate3d(522.5px, 3847.5px, 0px);">
+                                                                <ul class="p-3 space-y-1 text-gray-700 text-md"
+                                                                    aria-labelledby="dropdownSelectAcctButton">
+                                                                    <li>
+                                                                        <div
+                                                                            class="flex items-center p-2 rounded hover:bg-gray-100">
+                                                                            <label for="filter-radio-example-1"
+                                                                                class="w-full text-sm font-medium text-gray-900 rounded ms-2">
+                                                                                0002638989 - <span>
+                                                                                    &#8358;</span>40,000,000.00
+                                                                            </label>
+                                                                        </div>
+                                                                    </li>
+                                                                </ul>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+
+
+                                    <div class="grid sm:grid-cols-2 lg:grid-cols-2 gap-4">
+
+                                        <div class="flex flex-col">
+                                            <label for="text" class="block mb-2 text-sm font-semibold text-gray-900">New
+                                                Transaction Limit</label>
+
+                                            <div class="flex">
+                                                <span
+                                                    class="inline-flex items-center p-3 text-sm text-gray-900 bg-gray-200 border border-gray-300 rounded-e-0 border-e-0 rounded-s-md">
+                                                    &#8358;
+                                                </span>
+                                                <input type="text" id="website-admin"
+                                                    class="flex-1 block w-full min-w-0 p-3 text-sm font-semibold text-gray-900 border border-gray-300 rounded-none rounded-e-lg focus:ring-blue-500 focus:border-blue-500"
+                                                    placeholder="Enter Amount" />
+                                            </div>
+                                        </div>
+
+                                        <div class="flex flex-col">
+                                            <label for="text" class="block mb-2 text-sm font-semibold text-gray-900">
+                                                Transaction Pin
+                                            </label>
+
+                                            <div class="flex mb-4">
+                                                <span
+                                                    class="inline-flex items-center p-3 text-sm text-gray-900 bg-gray-200 border border-gray-300 rounded-e-0 border-e-0 rounded-s-md">
+                                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"
+                                                        fill="currentColor" class="w-4 h-4 text-gray-500">
+                                                        <path fill-rule="evenodd"
+                                                            d="M12 1.5a5.25 5.25 0 0 0-5.25 5.25v3a3 3 0 0 0-3 3v6.75a3 3 0 0 0 3 3h10.5a3 3 0 0 0 3-3v-6.75a3 3 0 0 0-3-3v-3c0-2.9-2.35-5.25-5.25-5.25Zm3.75 8.25v-3a3.75 3.75 0 1 0-7.5 0v3h7.5Z"
+                                                            clip-rule="evenodd" />
+                                                    </svg>
+                                                </span>
+                                                <input type="password" id="website-admin"
+                                                    class="flex-1 block w-full min-w-0 p-3 text-sm font-semibold text-gray-900 border border-gray-300 rounded-none rounded-e-lg focus:ring-blue-500 focus:border-blue-500"
+                                                    placeholder="Enter your Pin" />
+                                            </div>
+                                        </div>
+
+                                    </div>
+
+                                    <div class="flex items-start space-x-2 mb-8">
+                                        <input id="terms" type="checkbox"
+                                            class="mt-1 h-4 w-4 text-blue-600 border-gray-300 rounded focus:ring-blue-500">
+                                        <label for="terms" class="text-sm text-gray-700">
+                                            I agree to the
+                                            <a href="https://suntrustng.com/terms-of-use/" target="_blank"
+                                                class="text-blue-600 underline hover:text-blue-800">
+                                                Terms and Conditions
+                                            </a>
+                                        </label>
+                                    </div>
+
+
+                                    <div class="flex justify-start">
+                                        <a href="#"
+                                            data-modal-target="transaction_limit_modal"
+                                            data-modal-toggle="transaction_limit_modal"
+                                            class="main_btn text-center px-6 py-2.5 text-white text-sm font-medium rounded-lg shadow-md transition-all duration-300 hover:shadow-lg">
+                                            Update Limit
+                                        </a>
+                                    </div>
+                                </form>
+                            </div>
+                        </div>
+
+
+                        <!-- Change Pin Section -->
+                        <div class="grid grid-cols-1 md:grid-cols-1 lg:grid-cols-3 gap-4 mb-12 p-4 bg-white rounded-lg">
+
+                            <!-- Section Title -->
+                            <div class="col-span-1 flex flex-col overflow-x-auto mb-4">
+                                <label class="font-semibold text-md mb-1">Change Pin</label>
+                                <label class="max-w-xs font-normal text-xs text-gray-500 mb-4">
+                                    Update your current PIN for added security or personal preference
+                                </label>
+                            </div>
+
+                            <div class="col-span-2 flex justify-between">
+                                <form class="w-full">
+
+                                    <div class="grid sm:grid-cols-2 lg:grid-cols-2 gap-4">
+
+                                        <div class="flex flex-col">
+                                            <label for="text" class="block mb-2 text-sm font-semibold text-gray-900">
+                                                Old Transaction Pin
+                                            </label>
+
+                                            <div class="flex mb-4">
+                                                <span
+                                                    class="inline-flex items-center p-3 text-sm text-gray-900 bg-gray-200 border border-gray-300 rounded-e-0 border-e-0 rounded-s-md">
+                                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"
+                                                        fill="currentColor" class="w-4 h-4 text-gray-500">
+                                                        <path fill-rule="evenodd"
+                                                            d="M12 1.5a5.25 5.25 0 0 0-5.25 5.25v3a3 3 0 0 0-3 3v6.75a3 3 0 0 0 3 3h10.5a3 3 0 0 0 3-3v-6.75a3 3 0 0 0-3-3v-3c0-2.9-2.35-5.25-5.25-5.25Zm3.75 8.25v-3a3.75 3.75 0 1 0-7.5 0v3h7.5Z"
+                                                            clip-rule="evenodd" />
+                                                    </svg>
+                                                </span>
+                                                <input type="password" id="website-admin"
+                                                    class="flex-1 block w-full min-w-0 p-3 text-sm font-semibold text-gray-900 border border-gray-300 rounded-none rounded-e-lg focus:ring-blue-500 focus:border-blue-500"
+                                                    placeholder="Enter your Pin" />
+                                            </div>
+                                        </div>
+
+                                        <div class="flex flex-col">
+                                            <label for="text" class="block mb-2 text-sm font-semibold text-gray-900">
+                                                New Transaction Pin
+                                            </label>
+
+                                            <div class="flex mb-4">
+                                                <span
+                                                    class="inline-flex items-center p-3 text-sm text-gray-900 bg-gray-200 border border-gray-300 rounded-e-0 border-e-0 rounded-s-md">
+                                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"
+                                                        fill="currentColor" class="w-4 h-4 text-gray-500">
+                                                        <path fill-rule="evenodd"
+                                                            d="M12 1.5a5.25 5.25 0 0 0-5.25 5.25v3a3 3 0 0 0-3 3v6.75a3 3 0 0 0 3 3h10.5a3 3 0 0 0 3-3v-6.75a3 3 0 0 0-3-3v-3c0-2.9-2.35-5.25-5.25-5.25Zm3.75 8.25v-3a3.75 3.75 0 1 0-7.5 0v3h7.5Z"
+                                                            clip-rule="evenodd" />
+                                                    </svg>
+                                                </span>
+                                                <input type="password" id="website-admin"
+                                                    class="flex-1 block w-full min-w-0 p-3 text-sm font-semibold text-gray-900 border border-gray-300 rounded-none rounded-e-lg focus:ring-blue-500 focus:border-blue-500"
+                                                    placeholder="Enter your Pin" />
+                                            </div>
+                                        </div>
+
+                                        <div class="flex flex-col">
+                                            <label for="text" class="block mb-2 text-sm font-semibold text-gray-900">
+                                                Confirm New Transaction Pin
+                                            </label>
+
+                                            <div class="flex mb-4">
+                                                <span
+                                                    class="inline-flex items-center p-3 text-sm text-gray-900 bg-gray-200 border border-gray-300 rounded-e-0 border-e-0 rounded-s-md">
+                                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"
+                                                        fill="currentColor" class="w-4 h-4 text-gray-500">
+                                                        <path fill-rule="evenodd"
+                                                            d="M12 1.5a5.25 5.25 0 0 0-5.25 5.25v3a3 3 0 0 0-3 3v6.75a3 3 0 0 0 3 3h10.5a3 3 0 0 0 3-3v-6.75a3 3 0 0 0-3-3v-3c0-2.9-2.35-5.25-5.25-5.25Zm3.75 8.25v-3a3.75 3.75 0 1 0-7.5 0v3h7.5Z"
+                                                            clip-rule="evenodd" />
+                                                    </svg>
+                                                </span>
+                                                <input type="password" id="website-admin"
+                                                    class="flex-1 block w-full min-w-0 p-3 text-sm font-semibold text-gray-900 border border-gray-300 rounded-none rounded-e-lg focus:ring-blue-500 focus:border-blue-500"
+                                                    placeholder="Enter your Pin" />
+                                            </div>
+                                        </div>
+                                    </div>
+
+
+                                    <div class="flex justify-start">
+                                        <a href="#" data-modal-target="change_pin_modal"
+                                            data-modal-toggle="change_pin_modal"
+                                            class="main_btn text-center px-6 py-2.5 text-white text-sm font-medium rounded-lg shadow-md transition-all duration-300 hover:shadow-lg mt-6">
+                                            Change Pin
+                                        </a>
+                                    </div>
+                                </form>
+                            </div>
+                        </div>
+
+
+                        <!-- Reset Pin Section -->
+                        <div class="grid grid-cols-1 md:grid-cols-1 lg:grid-cols-3 gap-4 mb-12 p-4 bg-white rounded-lg">
+
+                            <!-- Section Title -->
+                            <div class="col-span-1 flex flex-col overflow-x-auto mb-4">
+                                <label class="font-semibold text-md mb-1">Reset Pin</label>
+                                <label class="max-w-xs font-normal text-xs text-gray-500 mb-4">
+                                    Forgot your PIN? Reset it here to regain secure access to your account.
+                                </label>
+                            </div>
+
+
+                            <div class="col-span-2 flex justify-between">
+                                <form class="w-full">
+
+                                    <div class="grid sm:grid-cols-2 lg:grid-cols-2 gap-4">
+
+                                        <div class="flex flex-col">
+                                            <label for="text" class="block mb-2 text-sm font-semibold text-gray-900">
+                                                Old Pin
+                                            </label>
+
+                                            <div class="flex mb-4">
+                                                <span
+                                                    class="inline-flex items-center p-3 text-sm text-gray-900 bg-gray-200 border border-gray-300 rounded-e-0 border-e-0 rounded-s-md">
+                                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"
+                                                        fill="currentColor" class="w-4 h-4 text-gray-500">
+                                                        <path fill-rule="evenodd"
+                                                            d="M12 1.5a5.25 5.25 0 0 0-5.25 5.25v3a3 3 0 0 0-3 3v6.75a3 3 0 0 0 3 3h10.5a3 3 0 0 0 3-3v-6.75a3 3 0 0 0-3-3v-3c0-2.9-2.35-5.25-5.25-5.25Zm3.75 8.25v-3a3.75 3.75 0 1 0-7.5 0v3h7.5Z"
+                                                            clip-rule="evenodd" />
+                                                    </svg>
+                                                </span>
+                                                <input type="password" id="website-admin"
+                                                    class="flex-1 block w-full min-w-0 p-3 text-sm font-semibold text-gray-900 border border-gray-300 rounded-none rounded-e-lg focus:ring-blue-500 focus:border-blue-500"
+                                                    placeholder="Enter your Pin" />
+                                            </div>
+                                        </div>
+
+
+                                        <div class="flex flex-col">
+                                            <label for="text" class="block mb-2 text-sm font-semibold text-gray-900">
+                                                New Pin
+                                            </label>
+
+                                            <div class="flex mb-4">
+                                                <span
+                                                    class="inline-flex items-center p-3 text-sm text-gray-900 bg-gray-200 border border-gray-300 rounded-e-0 border-e-0 rounded-s-md">
+                                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"
+                                                        fill="currentColor" class="w-4 h-4 text-gray-500">
+                                                        <path fill-rule="evenodd"
+                                                            d="M12 1.5a5.25 5.25 0 0 0-5.25 5.25v3a3 3 0 0 0-3 3v6.75a3 3 0 0 0 3 3h10.5a3 3 0 0 0 3-3v-6.75a3 3 0 0 0-3-3v-3c0-2.9-2.35-5.25-5.25-5.25Zm3.75 8.25v-3a3.75 3.75 0 1 0-7.5 0v3h7.5Z"
+                                                            clip-rule="evenodd" />
+                                                    </svg>
+                                                </span>
+                                                <input type="password" id="website-admin"
+                                                    class="flex-1 block w-full min-w-0 p-3 text-sm font-semibold text-gray-900 border border-gray-300 rounded-none rounded-e-lg focus:ring-blue-500 focus:border-blue-500"
+                                                    placeholder="Enter your Pin" />
+                                            </div>
+                                        </div>
+
+
+                                        <div class="flex flex-col">
+                                            <label for="text" class="block mb-2 text-sm font-semibold text-gray-900">
+                                                Confirm New Pin
+                                            </label>
+
+                                            <div class="flex mb-4">
+                                                <span
+                                                    class="inline-flex items-center p-3 text-sm text-gray-900 bg-gray-200 border border-gray-300 rounded-e-0 border-e-0 rounded-s-md">
+                                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"
+                                                        fill="currentColor" class="w-4 h-4 text-gray-500">
+                                                        <path fill-rule="evenodd"
+                                                            d="M12 1.5a5.25 5.25 0 0 0-5.25 5.25v3a3 3 0 0 0-3 3v6.75a3 3 0 0 0 3 3h10.5a3 3 0 0 0 3-3v-6.75a3 3 0 0 0-3-3v-3c0-2.9-2.35-5.25-5.25-5.25Zm3.75 8.25v-3a3.75 3.75 0 1 0-7.5 0v3h7.5Z"
+                                                            clip-rule="evenodd" />
+                                                    </svg>
+                                                </span>
+                                                <input type="password" id="website-admin"
+                                                    class="flex-1 block w-full min-w-0 p-3 text-sm font-semibold text-gray-900 border border-gray-300 rounded-none rounded-e-lg focus:ring-blue-500 focus:border-blue-500"
+                                                    placeholder="Enter your Pin" />
+                                            </div>
+                                        </div>
+                                    </div>
+
+
+                                    <div class="flex justify-start">
+                                        <a href="#" data-modal-target="reset_pin_modal"
+                                            data-modal-toggle="reset_pin_modal"
+                                            class="main_btn text-center px-6 py-2.5 text-white text-sm font-medium rounded-lg shadow-md transition-all duration-300 hover:shadow-lg mt-6">
+                                            Reset Pin
+                                        </a>
+                                    </div>
+                                </form>
+                            </div>
+                        </div>
+
+
+                        <!-- Security Question Section -->
+                        <div class="grid grid-cols-1 md:grid-cols-1 lg:grid-cols-3 gap-4 mb-12 p-4 bg-white rounded-lg">
+
+                            <!-- Section Title -->
+                            <div class="col-span-1 flex flex-col overflow-x-auto mb-4">
+                                <label class="font-semibold text-md mb-1">Security Question</label>
+                                <label class="max-w-xs font-normal text-xs text-gray-500 mb-4">
+                                    Choose a security question and answer to help verify your identity during account
+                                    recovery.
+                                </label>
+                            </div>
+
+
+                            <div class="col-span-2 flex justify-between">
+                                <form class="w-full">
+
+                                    <div class="grid sm:grid-cols-2 lg:grid-cols-2 gap-4">
+
+                                        <!-- Select Secret Question -->
+                                        <div class="flex flex-col">
+                                            <label for="secret_question"
+                                                class="block mb-2 text-sm font-semibold text-gray-900 dark:text-white">
+                                                Select a Question
+                                            </label>
+                                            <select id="secret_question"
+                                                class="bg-gray-50 border border-gray-300 text-green-900 text-sm rounded-lg focus:ring-gray-500 focus:border-gray-500 block w-full p-2.5">
+                                                <option selected>Choose a Question</option>
+                                                <option>Who's your best friend</option>
+                                                <option>What's your favorite Holiday</option>
+                                            </select>
+                                        </div>
+
+
+                                        <div class="flex flex-col">
+                                            <label for="text" class="block mb-2 text-sm font-semibold text-gray-900">
+                                                Secret Answer
+                                            </label>
+
+                                            <div class="flex mb-4">
+                                                <span
+                                                    class="inline-flex items-center p-3 text-sm text-gray-900 bg-gray-200 border border-gray-300 rounded-e-0 border-e-0 rounded-s-md">
+                                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"
+                                                        fill="currentColor" class="w-4 h-4 text-gray-500">
+                                                        <path fill-rule="evenodd"
+                                                            d="M4.848 2.771A49.144 49.144 0 0 1 12 2.25c2.43 0 4.817.178 7.152.52 1.978.292 3.348 2.024 3.348 3.97v6.02c0 1.946-1.37 3.678-3.348 3.97a48.901 48.901 0 0 1-3.476.383.39.39 0 0 0-.297.17l-2.755 4.133a.75.75 0 0 1-1.248 0l-2.755-4.133a.39.39 0 0 0-.297-.17 48.9 48.9 0 0 1-3.476-.384c-1.978-.29-3.348-2.024-3.348-3.97V6.741c0-1.946 1.37-3.68 3.348-3.97ZM6.75 8.25a.75.75 0 0 1 .75-.75h9a.75.75 0 0 1 0 1.5h-9a.75.75 0 0 1-.75-.75Zm.75 2.25a.75.75 0 0 0 0 1.5H12a.75.75 0 0 0 0-1.5H7.5Z"
+                                                            clip-rule="evenodd" />
+                                                    </svg>
+
+                                                </span>
+                                                <input type="text" id="website-admin"
+                                                    class="flex-1 block w-full min-w-0 p-3 text-sm font-semibold text-gray-900 border border-gray-300 rounded-none rounded-e-lg focus:ring-blue-500 focus:border-blue-500"
+                                                    placeholder="Enter your secret answer" />
+                                            </div>
+                                        </div>
+
+
+
+                                        <div class="flex flex-col">
+                                            <label for="text" class="block mb-2 text-sm font-semibold text-gray-900">
+                                                Hint (Optional)
+                                            </label>
+
+                                            <div class="flex mb-4">
+                                                <span
+                                                    class="inline-flex items-center p-3 text-sm text-gray-900 bg-gray-200 border border-gray-300 rounded-e-0 border-e-0 rounded-s-md">
+                                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"
+                                                        fill="currentColor" class="w-4 h-4 text-gray-500">
+                                                        <path fill-rule="evenodd"
+                                                            d="M4.848 2.771A49.144 49.144 0 0 1 12 2.25c2.43 0 4.817.178 7.152.52 1.978.292 3.348 2.024 3.348 3.97v6.02c0 1.946-1.37 3.678-3.348 3.97a48.901 48.901 0 0 1-3.476.383.39.39 0 0 0-.297.17l-2.755 4.133a.75.75 0 0 1-1.248 0l-2.755-4.133a.39.39 0 0 0-.297-.17 48.9 48.9 0 0 1-3.476-.384c-1.978-.29-3.348-2.024-3.348-3.97V6.741c0-1.946 1.37-3.68 3.348-3.97ZM6.75 8.25a.75.75 0 0 1 .75-.75h9a.75.75 0 0 1 0 1.5h-9a.75.75 0 0 1-.75-.75Zm.75 2.25a.75.75 0 0 0 0 1.5H12a.75.75 0 0 0 0-1.5H7.5Z"
+                                                            clip-rule="evenodd" />
+                                                    </svg>
+
+                                                </span>
+                                                <input type="text" id="website-admin"
+                                                    class="flex-1 block w-full min-w-0 p-3 text-sm font-semibold text-gray-900 border border-gray-300 rounded-none rounded-e-lg focus:ring-blue-500 focus:border-blue-500"
+                                                    placeholder="Provide a Hint for your Security Question" />
+                                            </div>
+                                        </div>
+
+
+                                        <div class="flex flex-col">
+                                            <label for="text" class="block mb-2 text-sm font-semibold text-gray-900">
+                                                Pin (Enter your Login Pin to confirm this action)
+                                            </label>
+
+                                            <div class="flex mb-4">
+                                                <span
+                                                    class="inline-flex items-center p-3 text-sm text-gray-900 bg-gray-200 border border-gray-300 rounded-e-0 border-e-0 rounded-s-md">
+                                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"
+                                                        fill="currentColor" class="w-4 h-4 text-gray-500">
+                                                        <path fill-rule="evenodd"
+                                                            d="M12 1.5a5.25 5.25 0 0 0-5.25 5.25v3a3 3 0 0 0-3 3v6.75a3 3 0 0 0 3 3h10.5a3 3 0 0 0 3-3v-6.75a3 3 0 0 0-3-3v-3c0-2.9-2.35-5.25-5.25-5.25Zm3.75 8.25v-3a3.75 3.75 0 1 0-7.5 0v3h7.5Z"
+                                                            clip-rule="evenodd" />
+                                                    </svg>
+                                                </span>
+                                                <input type="password" id="website-admin"
+                                                    class="flex-1 block w-full min-w-0 p-3 text-sm font-semibold text-gray-900 border border-gray-300 rounded-none rounded-e-lg focus:ring-blue-500 focus:border-blue-500"
+                                                    placeholder="Enter your Pin" />
+                                            </div>
+                                        </div>
+
+                                    </div>
+
+
+                                    <div class="flex justify-start">
+                                        <a href="#"
+                                            data-modal-target="secret_question_modal"
+                                            data-modal-toggle="secret_question_modal"
+                                            class="main_btn text-center px-6 py-2.5 text-white text-sm font-medium rounded-lg shadow-md transition-all duration-300 hover:shadow-lg mt-6">
+                                            Submit Question
+                                        </a>
+                                    </div>
+                                </form>
+                            </div>
+                        </div>
+
+
+                        <!-- Alert Types Section -->
+                        <div class="grid grid-cols-1 md:grid-cols-1 lg:grid-cols-3 gap-8 mb-12 p-4 bg-white rounded-lg">
+
+                            <!-- Section Title -->
+                            <div class="col-span-1 flex flex-col overflow-x-auto mb-4">
+                                <label class="font-semibold text-md mb-1">Alert Types</label>
+                                <label class="max-w-xs font-normal text-xs text-gray-500 mb-4">
+                                    Select which transaction alerts you want to receive or mute, such as debit, credit,
+                                    or login notifications.
+                                </label>
+                            </div>
+
+
+                            <div class="col-span-2 flex flex-codl justify-between">
+                                <form class="w-full">
+                                    <div class="grid sm:grid-cols-1 lg:grid-cols-1 gap-4 mb-8">
+                                        <div class="relative overflow-x-auto shadow-md sm:rounded-lg">
+                                            <table
+                                                class="w-full text-sm text-left rtl:text-right text-gray-500 dark:text-gray-400">
+                                                <thead
+                                                    class="text-sm text-gray-700 uppercase bg-gray-50 dark:bg-gray-700 dark:text-gray-400">
+                                                    <tr>
+                                                        <th scope="col" class="px-6 py-3">
+                                                            Alert Type
+                                                        </th>
+
+
+                                                        <th scope="col" class="px-6 py-3">
+                                                            Description
+                                                        </th>
+
+
+                                                        <th scope="col" class="px-6 py-3">
+                                                            Turn On / Off
+                                                        </th>
+                                                    </tr>
+                                                </thead>
+
+
+                                                <tbody>
+                                                    <tr class="bg-white border-b dark:bg-gray-800 dark:border-gray-700">
+                                                        <th scope="row"
+                                                            class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
+                                                            Credit Alerts
+                                                        </th>
+
+                                                        <td class="px-6 py-4">
+                                                            Notify me when money is deposited into my account.
+                                                        </td>
+
+
+                                                        <td class="px-6 py-4 text-right">
+                                                            <label
+                                                                class="flex items-center justify-center cursor-pointer">
+                                                                <input type="checkbox" value="" class="sr-only peer">
+                                                                <div
+                                                                    class="relative w-11 h-6 bg-gray-200 peer-focus:outline-none peer-focus:ring-4 peer-focus:ring-green-300 rounded-full peer peer-checked:after:translate-x-full rtl:peer-checked:after:-translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:start-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-green-600">
+                                                                </div>
+                                                            </label>
+                                                        </td>
+                                                    </tr>
+
+
+                                                    <tr class="bg-white border-b dark:bg-gray-800 dark:border-gray-700">
+                                                        <th scope="row"
+                                                            class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
+                                                            Debit Alerts
+                                                        </th>
+
+                                                        <td class="px-6 py-4">
+                                                            Notify me when money is withdrawn out of my account.
+                                                        </td>
+
+
+                                                        <td class="px-6 py-4 text-right">
+                                                            <label
+                                                                class="flex items-center justify-center cursor-pointer">
+                                                                <input type="checkbox" value="" class="sr-only peer">
+                                                                <div
+                                                                    class="relative w-11 h-6 bg-gray-200 peer-focus:outline-none peer-focus:ring-4 peer-focus:ring-green-300 rounded-full peer peer-checked:after:translate-x-full rtl:peer-checked:after:-translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:start-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-green-600">
+                                                                </div>
+                                                            </label>
+                                                        </td>
+                                                    </tr>
+
+
+                                                    <tr class="bg-white border-b dark:bg-gray-800 dark:border-gray-700">
+                                                        <th scope="row"
+                                                            class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
+                                                            ATM / POS Withdrawal Alerts
+                                                        </th>
+
+                                                        <td class="px-6 py-4">
+                                                            Track cash withdrawals and card transactions instantly.
+                                                        </td>
+
+                                                        <td class="px-6 py-4 text-right">
+                                                            <label
+                                                                class="flex items-center justify-center cursor-pointer">
+                                                                <input type="checkbox" value="" class="sr-only peer">
+                                                                <div
+                                                                    class="relative w-11 h-6 bg-gray-200 peer-focus:outline-none peer-focus:ring-4 peer-focus:ring-green-300 rounded-full peer peer-checked:after:translate-x-full rtl:peer-checked:after:-translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:start-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-green-600">
+                                                                </div>
+                                                            </label>
+                                                        </td>
+                                                    </tr>
+
+                                                </tbody>
+                                            </table>
+                                        </div>
+
+                                    </div>
+
+                                    <div class="flex justify-start">
+                                        <a href="#" data-modal-target="save_changes_modal"
+                                            data-modal-toggle="save_changes_modal"
+                                            class="main_btn text-center px-6 py-2.5 text-white text-sm font-medium rounded-lg shadow-md transition-all duration-300 hover:shadow-lg mt-6">
+                                            Save changes
+                                        </a>
+                                    </div>
+                                </form>
+                            </div>
+                        </div>
+
+
+                        <!-- Preferred Method of Confirmation Section -->
+                        <div class="grid grid-cols-1 md:grid-cols-1 lg:grid-cols-3 gap-8 mb-12 p-4 bg-white rounded-lg">
+
+                            <!-- Section Title -->
+                            <div class="col-span-1 flex flex-col overflow-x-auto mb-4">
+                                <label class="font-semibold text-md mb-1">Preferred Method</label>
+                                <label class="max-w-xs font-normal text-xs text-gray-500 mb-4">
+                                    Choose how you want to authorize transactions.
+                                </label>
+                            </div>
+
+
+                            <div class="col-span-2 flex flex-codl justify-between">
+                                <form class="w-full">
+                                    <div class="grid sm:grid-cols-1 lg:grid-cols-1 gap-4 mb-8">
+                                        <div class="relative overflow-x-auto shadow-md sm:rounded-lg">
+                                            <table
+                                                class="w-full text-sm text-left rtl:text-right text-gray-500 dark:text-gray-400">
+                                                <thead
+                                                    class="text-sm text-gray-700 uppercase bg-gray-50 dark:bg-gray-700 dark:text-gray-400">
+                                                    <tr>
+                                                        <th scope="col" class="px-6 py-3">
+                                                            Alert Type
+                                                        </th>
+
+
+                                                        <th scope="col" class="px-6 py-3">
+                                                            Description
+                                                        </th>
+
+
+                                                        <th scope="col" class="px-6 py-3">
+                                                            Turn On / Off
+                                                        </th>
+                                                    </tr>
+                                                </thead>
+
+
+                                                <tbody>
+                                                    <tr class="bg-white border-b dark:bg-gray-800 dark:border-gray-700">
+                                                        <th scope="row"
+                                                            class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
+                                                            Pin / Password
+                                                        </th>
+
+                                                        <td class="px-6 py-4">
+                                                            Confirm a Transaction using my Pin or Password
+                                                        </td>
+
+
+                                                        <td class="px-6 py-4 text-right">
+                                                            <label
+                                                                class="flex items-center justify-center cursor-pointer">
+                                                                <input type="checkbox" value="" class="sr-only peer">
+                                                                <div
+                                                                    class="relative w-11 h-6 bg-gray-200 peer-focus:outline-none peer-focus:ring-4 peer-focus:ring-green-300 rounded-full peer peer-checked:after:translate-x-full rtl:peer-checked:after:-translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:start-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-green-600">
+                                                                </div>
+                                                            </label>
+                                                        </td>
+                                                    </tr>
+
+
+                                                    <tr class="bg-white border-b dark:bg-gray-800 dark:border-gray-700">
+                                                        <th scope="row"
+                                                            class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
+                                                            Authenticator App Code
+                                                        </th>
+
+                                                        <td class="px-6 py-4">
+                                                            Use the Suntrust Bank Authenticator app to generate a token.
+                                                        </td>
+
+                                                        <td class="px-6 py-4 text-right">
+                                                            <label
+                                                                class="flex items-center justify-center cursor-pointer">
+                                                                <input type="checkbox" value="" class="sr-only peer">
+                                                                <div
+                                                                    class="relative w-11 h-6 bg-gray-200 peer-focus:outline-none peer-focus:ring-4 peer-focus:ring-green-300 rounded-full peer peer-checked:after:translate-x-full rtl:peer-checked:after:-translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:start-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-green-600">
+                                                                </div>
+                                                            </label>
+                                                        </td>
+                                                    </tr>
+
+                                                </tbody>
+                                            </table>
+                                        </div>
+
+                                    </div>
+
+                                    <div class="flex justify-start">
+                                        <a href="#" data-modal-target="save_changes_modal"
+                                            data-modal-toggle="save_changes_modal"
+                                            class="main_btn text-center px-6 py-2.5 text-white text-sm font-medium rounded-lg shadow-md transition-all duration-300 hover:shadow-lg mt-6">
+                                            Save changes
+                                        </a>
+                                    </div>
+                                </form>
+                            </div>
+                        </div>
+
+                    </div>
+
+
+                    <!-- Login Settings Tab -->
+                    <div class="hidden rounded-lg bg-gray-50" id="login" role="tabpanel" aria-labelledby="login-tab">
+
+                        <!-- Change Password Section -->
+                        <div class="grid grid-cols-1 md:grid-cols-1 lg:grid-cols-3 gap-4 mb-12 p-4 bg-white rounded-lg">
+
+                            <!-- Section Title -->
+                            <div class="col-span-1 flex flex-col overflow-x-auto mb-4">
+                                <label class="font-semibold text-md mb-1">Change Password</label>
+                                <label class="max-w-xs font-normal text-xs text-gray-500 mb-4">
+                                    Update your current Password for added security or personal preference
+                                </label>
+                            </div>
+
+                            <div class="col-span-2 flex justify-between">
+                                <form class="w-full">
+
+                                    <div class="grid sm:grid-cols-2 lg:grid-cols-2 gap-4">
+                                        <div class="flex flex-col">
+                                            <label for="text" class="block mb-2 text-sm font-semibold text-gray-900">
+                                                Old Password
+                                            </label>
+
+                                            <div class="flex mb-4">
+                                                <span
+                                                    class="inline-flex items-center p-3 text-sm text-gray-900 bg-gray-200 border border-gray-300 rounded-e-0 border-e-0 rounded-s-md">
+                                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"
+                                                        fill="currentColor" class="w-4 h-4 text-gray-500">
+                                                        <path fill-rule="evenodd"
+                                                            d="M12 1.5a5.25 5.25 0 0 0-5.25 5.25v3a3 3 0 0 0-3 3v6.75a3 3 0 0 0 3 3h10.5a3 3 0 0 0 3-3v-6.75a3 3 0 0 0-3-3v-3c0-2.9-2.35-5.25-5.25-5.25Zm3.75 8.25v-3a3.75 3.75 0 1 0-7.5 0v3h7.5Z"
+                                                            clip-rule="evenodd" />
+                                                    </svg>
+                                                </span>
+                                                <input type="password" id="website-admin"
+                                                    class="flex-1 block w-full min-w-0 p-3 text-sm font-semibold text-gray-900 border border-gray-300 rounded-none rounded-e-lg focus:ring-blue-500 focus:border-blue-500"
+                                                    placeholder="Enter your Pin" />
+                                            </div>
+                                        </div>
+
+                                        <div class="flex flex-col">
+                                            <label for="text" class="block mb-2 text-sm font-semibold text-gray-900">
+                                                New Password
+                                            </label>
+
+                                            <div class="flex mb-4">
+                                                <span
+                                                    class="inline-flex items-center p-3 text-sm text-gray-900 bg-gray-200 border border-gray-300 rounded-e-0 border-e-0 rounded-s-md">
+                                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"
+                                                        fill="currentColor" class="w-4 h-4 text-gray-500">
+                                                        <path fill-rule="evenodd"
+                                                            d="M12 1.5a5.25 5.25 0 0 0-5.25 5.25v3a3 3 0 0 0-3 3v6.75a3 3 0 0 0 3 3h10.5a3 3 0 0 0 3-3v-6.75a3 3 0 0 0-3-3v-3c0-2.9-2.35-5.25-5.25-5.25Zm3.75 8.25v-3a3.75 3.75 0 1 0-7.5 0v3h7.5Z"
+                                                            clip-rule="evenodd" />
+                                                    </svg>
+                                                </span>
+                                                <input type="password" id="website-admin"
+                                                    class="flex-1 block w-full min-w-0 p-3 text-sm font-semibold text-gray-900 border border-gray-300 rounded-none rounded-e-lg focus:ring-blue-500 focus:border-blue-500"
+                                                    placeholder="Enter your Pin" />
+                                            </div>
+                                        </div>
+
+                                        <div class="flex flex-col">
+                                            <label for="text" class="block mb-2 text-sm font-semibold text-gray-900">
+                                                Confirm New Password
+                                            </label>
+
+                                            <div class="flex mb-4">
+                                                <span
+                                                    class="inline-flex items-center p-3 text-sm text-gray-900 bg-gray-200 border border-gray-300 rounded-e-0 border-e-0 rounded-s-md">
+                                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"
+                                                        fill="currentColor" class="w-4 h-4 text-gray-500">
+                                                        <path fill-rule="evenodd"
+                                                            d="M12 1.5a5.25 5.25 0 0 0-5.25 5.25v3a3 3 0 0 0-3 3v6.75a3 3 0 0 0 3 3h10.5a3 3 0 0 0 3-3v-6.75a3 3 0 0 0-3-3v-3c0-2.9-2.35-5.25-5.25-5.25Zm3.75 8.25v-3a3.75 3.75 0 1 0-7.5 0v3h7.5Z"
+                                                            clip-rule="evenodd" />
+                                                    </svg>
+                                                </span>
+                                                <input type="password" id="website-admin"
+                                                    class="flex-1 block w-full min-w-0 p-3 text-sm font-semibold text-gray-900 border border-gray-300 rounded-none rounded-e-lg focus:ring-blue-500 focus:border-blue-500"
+                                                    placeholder="Enter your Pin" />
+                                            </div>
+                                        </div>
+                                    </div>
+
+
+                                    <div class="flex justify-start">
+                                        <a href="#"
+                                            data-modal-target="change_password_modal"
+                                            data-modal-toggle="change_password_modal"
+                                            class="main_btn text-center px-6 py-2.5 text-white text-sm font-medium rounded-lg shadow-md transition-all duration-300 hover:shadow-lg mt-6">
+                                            Change Password
+                                        </a>
+                                    </div>
+                                </form>
+                            </div>
+                        </div>
+
+
+                        <!-- Alert Types Section -->
+                        <div class="grid grid-cols-1 md:grid-cols-1 lg:grid-cols-3 gap-8 mb-12 p-4 bg-white rounded-lg">
+
+                            <!-- Section Title -->
+                            <div class="col-span-1 flex flex-col overflow-x-auto mb-4">
+                                <label class="font-semibold text-md mb-1">Alert Types</label>
+                                <label class="max-w-xs font-normal text-xs text-gray-500 mb-4">
+                                    Select which transaction alerts you want to receive or mute, such as debit, credit,
+                                    or login notifications.
+                                </label>
+                            </div>
+
+
+                            <div class="col-span-2 flex flex-codl justify-between">
+                                <form class="w-full">
+                                    <div class="grid sm:grid-cols-1 lg:grid-cols-1 gap-4 mb-8">
+                                        <div class="relative overflow-x-auto shadow-md sm:rounded-lg">
+                                            <table
+                                                class="w-full text-sm text-left rtl:text-right text-gray-500 dark:text-gray-400">
+                                                <thead
+                                                    class="text-sm text-gray-700 uppercase bg-gray-50 dark:bg-gray-700 dark:text-gray-400">
+                                                    <tr>
+                                                        <th scope="col" class="px-6 py-3">
+                                                            Alert Type
+                                                        </th>
+
+
+                                                        <th scope="col" class="px-6 py-3">
+                                                            Description
+                                                        </th>
+
+
+                                                        <th scope="col" class="px-6 py-3">
+                                                            Turn On / Off
+                                                        </th>
+                                                    </tr>
+                                                </thead>
+
+                                                <tbody>
+                                                    <tr class="bg-white border-b dark:bg-gray-800 dark:border-gray-700">
+                                                        <th scope="row"
+                                                            class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
+                                                            Email Alerts
+                                                        </th>
+
+                                                        <td class="px-6 py-4">
+                                                            Send me an email alert when i login into my Internet Banking
+                                                            application.
+                                                        </td>
+
+
+                                                        <td class="px-6 py-4 text-right">
+                                                            <label
+                                                                class="flex items-center justify-center cursor-pointer">
+                                                                <input type="checkbox" value="" class="sr-only peer">
+                                                                <div
+                                                                    class="relative w-11 h-6 bg-gray-200 peer-focus:outline-none peer-focus:ring-4 peer-focus:ring-green-300 rounded-full peer peer-checked:after:translate-x-full rtl:peer-checked:after:-translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:start-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-green-600">
+                                                                </div>
+                                                            </label>
+                                                        </td>
+                                                    </tr>
+
+
+                                                    <tr class="bg-white border-b dark:bg-gray-800 dark:border-gray-700">
+                                                        <th scope="row"
+                                                            class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
+                                                            New Device Login Alerts
+                                                        </th>
+
+                                                        <td class="px-6 py-4">
+                                                            Alert me when my account is accessed from a new device.
+                                                        </td>
+
+
+                                                        <td class="px-6 py-4 text-right">
+                                                            <label
+                                                                class="flex items-center justify-center cursor-pointer">
+                                                                <input type="checkbox" value="" class="sr-only peer">
+                                                                <div
+                                                                    class="relative w-11 h-6 bg-gray-200 peer-focus:outline-none peer-focus:ring-4 peer-focus:ring-green-300 rounded-full peer peer-checked:after:translate-x-full rtl:peer-checked:after:-translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:start-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-green-600">
+                                                                </div>
+                                                            </label>
+                                                        </td>
+                                                    </tr>
+
+
+                                                    <tr class="bg-white border-b dark:bg-gray-800 dark:border-gray-700">
+                                                        <th scope="row"
+                                                            class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
+                                                            Successful Login Attempt Alert
+                                                        </th>
+
+                                                        <td class="px-6 py-4">
+                                                            Get a confirmation when you successfully log in the Internet
+                                                            Banking application
+                                                        </td>
+
+
+                                                        <td class="px-6 py-4 text-right">
+                                                            <label
+                                                                class="flex items-center justify-center cursor-pointer">
+                                                                <input type="checkbox" value="" class="sr-only peer">
+                                                                <div
+                                                                    class="relative w-11 h-6 bg-gray-200 peer-focus:outline-none peer-focus:ring-4 peer-focus:ring-green-300 rounded-full peer peer-checked:after:translate-x-full rtl:peer-checked:after:-translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:start-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-green-600">
+                                                                </div>
+                                                            </label>
+                                                        </td>
+                                                    </tr>
+
+
+                                                    <tr class="bg-white border-b dark:bg-gray-800 dark:border-gray-700">
+                                                        <th scope="row"
+                                                            class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
+                                                            Failed Login Attempt Alert
+                                                        </th>
+
+                                                        <td class="px-6 py-4">
+                                                            Notify me when there are unsuccessful login attempts.
+                                                        </td>
+
+
+                                                        <td class="px-6 py-4 text-right">
+                                                            <label
+                                                                class="flex items-center justify-center cursor-pointer">
+                                                                <input type="checkbox" value="" class="sr-only peer">
+                                                                <div
+                                                                    class="relative w-11 h-6 bg-gray-200 peer-focus:outline-none peer-focus:ring-4 peer-focus:ring-green-300 rounded-full peer peer-checked:after:translate-x-full rtl:peer-checked:after:-translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:start-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-green-600">
+                                                                </div>
+                                                            </label>
+                                                        </td>
+                                                    </tr>
+
+
+                                                    <tr class="bg-white border-b dark:bg-gray-800 dark:border-gray-700">
+                                                        <th scope="row"
+                                                            class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
+                                                            Password Change Alert
+                                                        </th>
+
+                                                        <td class="px-6 py-4">
+                                                            Notify me when my password is updated.
+                                                        </td>
+
+
+                                                        <td class="px-6 py-4 text-right">
+                                                            <label
+                                                                class="flex items-center justify-center cursor-pointer">
+                                                                <input type="checkbox" value="" class="sr-only peer">
+                                                                <div
+                                                                    class="relative w-11 h-6 bg-gray-200 peer-focus:outline-none peer-focus:ring-4 peer-focus:ring-green-300 rounded-full peer peer-checked:after:translate-x-full rtl:peer-checked:after:-translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:start-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-green-600">
+                                                                </div>
+                                                            </label>
+                                                        </td>
+                                                    </tr>
+
+                                                </tbody>
+                                            </table>
+                                        </div>
+
+                                    </div>
+
+                                    <div class="flex justify-start">
+                                        <a href="#" data-modal-target="save_changes_modal"
+                                            data-modal-toggle="save_changes_modal"
+                                            class="main_btn text-center px-6 py-2.5 text-white text-sm font-medium rounded-lg shadow-md transition-all duration-300 hover:shadow-lg mt-6">
+                                            Save changes
+                                        </a>
+                                    </div>
+                                </form>
+                            </div>
+                        </div>
+
+
+                        <!-- Preferred Method of Confirmation Section -->
+                        <div class="grid grid-cols-1 md:grid-cols-1 lg:grid-cols-3 gap-8 mb-12 p-4 bg-white rounded-lg">
+
+                            <!-- Section Title -->
+                            <div class="col-span-1 flex flex-col overflow-x-auto mb-4">
+                                <label class="font-semibold text-md mb-1">Preferred Method</label>
+                                <label class="max-w-xs font-normal text-xs text-gray-500 mb-4">
+                                    Choose how you want to authorize transactions.
+                                </label>
+                            </div>
+
+
+                            <div class="col-span-2 flex flex-codl justify-between">
+                                <form class="w-full">
+                                    <div class="grid sm:grid-cols-1 lg:grid-cols-1 gap-4 mb-8">
+                                        <div class="relative overflow-x-auto shadow-md sm:rounded-lg">
+                                            <table
+                                                class="w-full text-sm text-left rtl:text-right text-gray-500 dark:text-gray-400">
+                                                <thead
+                                                    class="text-sm text-gray-700 uppercase bg-gray-50 dark:bg-gray-700 dark:text-gray-400">
+                                                    <tr>
+                                                        <th scope="col" class="px-6 py-3">
+                                                            Alert Type
+                                                        </th>
+
+
+                                                        <th scope="col" class="px-6 py-3">
+                                                            Description
+                                                        </th>
+
+
+                                                        <th scope="col" class="px-6 py-3">
+                                                            Turn On / Off
+                                                        </th>
+                                                    </tr>
+                                                </thead>
+
+
+                                                <tbody>
+                                                    <tr class="bg-white border-b dark:bg-gray-800 dark:border-gray-700">
+                                                        <th scope="row"
+                                                            class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
+                                                            Username + Password
+                                                        </th>
+
+                                                        <td class="px-6 py-4">
+                                                            Standard Requirements to login into the Internet Banking
+                                                            application.
+                                                        </td>
+
+
+                                                        <td class="px-6 py-4 text-right">
+                                                            <label
+                                                                class="flex items-center justify-center cursor-pointer">
+                                                                <input type="checkbox" value="" class="sr-only peer">
+                                                                <div
+                                                                    class="relative w-11 h-6 bg-gray-200 peer-focus:outline-none peer-focus:ring-4 peer-focus:ring-green-300 rounded-full peer peer-checked:after:translate-x-full rtl:peer-checked:after:-translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:start-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-green-600">
+                                                                </div>
+                                                            </label>
+                                                        </td>
+                                                    </tr>
+
+
+                                                    <tr class="bg-white border-b dark:bg-gray-800 dark:border-gray-700">
+                                                        <th scope="row"
+                                                            class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
+                                                            Username + Password + One-Time Password (OTP)
+                                                        </th>
+
+                                                        <td class="px-6 py-4">
+                                                            Sent via SMS or email after entering password.
+                                                        </td>
+
+
+                                                        <td class="px-6 py-4 text-right">
+                                                            <label
+                                                                class="flex items-center justify-center cursor-pointer">
+                                                                <input type="checkbox" value="" class="sr-only peer">
+                                                                <div
+                                                                    class="relative w-11 h-6 bg-gray-200 peer-focus:outline-none peer-focus:ring-4 peer-focus:ring-green-300 rounded-full peer peer-checked:after:translate-x-full rtl:peer-checked:after:-translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:start-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-green-600">
+                                                                </div>
+                                                            </label>
+                                                        </td>
+                                                    </tr>
+
+
+                                                    <tr class="bg-white border-b dark:bg-gray-800 dark:border-gray-700">
+                                                        <th scope="row"
+                                                            class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
+                                                            Password + Authenticator App Code
+                                                        </th>
+
+                                                        <td class="px-6 py-4">
+                                                            Use the Suntrust Bank Authenticator app to generate a token.
+                                                        </td>
+
+                                                        <td class="px-6 py-4 text-right">
+                                                            <label
+                                                                class="flex items-center justify-center cursor-pointer">
+                                                                <input type="checkbox" value="" class="sr-only peer">
+                                                                <div
+                                                                    class="relative w-11 h-6 bg-gray-200 peer-focus:outline-none peer-focus:ring-4 peer-focus:ring-green-300 rounded-full peer peer-checked:after:translate-x-full rtl:peer-checked:after:-translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:start-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-green-600">
+                                                                </div>
+                                                            </label>
+                                                        </td>
+                                                    </tr>
+
+                                                </tbody>
+                                            </table>
+                                        </div>
+
+                                    </div>
+
+                                    <div class="flex justify-start">
+                                        <a href="#" data-modal-target="save_changes_modal"
+                                            data-modal-toggle="save_changes_modal"
+                                            class="main_btn text-center px-6 py-2.5 text-white text-sm font-medium rounded-lg shadow-md transition-all duration-300 hover:shadow-lg mt-6">
+                                            Save changes
+                                        </a>
+                                    </div>
+                                </form>
+                            </div>
+                        </div>
+
+                    </div>
+
+
+                    <!-- Help & Support Tab -->
+                    <div class="hidden rounded-lg bg-gray-50 overflow-x-auto" id="help_and_support" role="tabpanel"
+                        aria-labelledby="help_and_support-tab">
+
+                        <!-- Report Error Section -->
+                        <div class="grid grid-cols-1 md:grid-cols-1 lg:grid-cols-3 gap-4 mb-12 p-4 bg-white rounded-lg">
+
+                            <!-- Section Title -->
+                            <div class="col-span-1 flex flex-col overflow-x-auto mb-4">
+                                <label class="font-semibold text-md mb-1">Report Error Transaction</label>
+                                <label class="max-w-xs font-normal text-xs text-gray-500 mb-4">
+                                    Found an issue with a transaction? Let us know so we can investigate and resolve it
+                                    promptly.
+                                </label>
+                            </div>
+
+                            <div class="col-span-2 flex justify-between">
+                                <form class="w-full">
+
+                                    <div class="grid sm:grid-cols-2 lg:grid-cols-2 gap-4">
+
+                                        <div class="flex flex-col">
+                                            <label for="text" class="block mb-2 text-sm font-semibold text-gray-900">
+                                                Transaction Reference Number
+                                            </label>
+
+                                            <div class="flex mb-4">
+                                                <span
+                                                    class="inline-flex items-center p-3 text-sm text-gray-900 bg-gray-200 border border-gray-300 rounded-e-0 border-e-0 rounded-s-md">
+                                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"
+                                                        fill="currentColor" class="w-4 h-4 text-gray-500">
+                                                        <path fill-rule="evenodd"
+                                                            d="M11.097 1.515a.75.75 0 0 1 .589.882L10.666 7.5h4.47l1.079-5.397a.75.75 0 1 1 1.47.294L16.665 7.5h3.585a.75.75 0 0 1 0 1.5h-3.885l-1.2 6h3.585a.75.75 0 0 1 0 1.5h-3.885l-1.08 5.397a.75.75 0 1 1-1.47-.294l1.02-5.103h-4.47l-1.08 5.397a.75.75 0 1 1-1.47-.294l1.02-5.103H3.75a.75.75 0 0 1 0-1.5h3.885l1.2-6H5.25a.75.75 0 0 1 0-1.5h3.885l1.08-5.397a.75.75 0 0 1 .882-.588ZM10.365 9l-1.2 6h4.47l1.2-6h-4.47Z"
+                                                            clip-rule="evenodd" />
+                                                    </svg>
+
+                                                </span>
+                                                <input type="text" id="website-admin"
+                                                    class="flex-1 block w-full min-w-0 p-3 text-sm font-semibold text-gray-900 border border-gray-300 rounded-none rounded-e-lg focus:ring-blue-500 focus:border-blue-500"
+                                                    placeholder="Enter Transaction Reference Number" />
+                                            </div>
+                                        </div>
+
+                                        <!-- Select Error Type -->
+                                        <div class="flex flex-col">
+                                            <label for="error_type"
+                                                class="block mb-2 text-sm font-semibold text-gray-900 dark:text-white">
+                                                Type of Error
+                                            </label>
+                                            <select id="error_type"
+                                                class="bg-gray-50 border border-gray-300 text-green-900 text-sm rounded-lg focus:ring-gray-500 focus:border-gray-500 block w-full p-2.5">
+                                                <option selected>Choose a Question</option>
+                                                <option>Sent too much money</option>
+                                                <option>Sent to the wrong account</option>
+                                            </select>
+                                        </div>
+
+                                        <!-- Upload Screenshot Error -->
+                                        <div class="flex flex-col w-full">
+                                            <label for="text" class="block mb-2 text-sm font-semibold text-gray-900">
+                                                Upload Screenshot Error
+                                            </label>
+
+
+                                            <div class="flex items-center justify-center w-full">
+                                                <label for="dropzone-file"
+                                                    class="flex flex-col items-center justify-center w-full h-48 border-2 border-gray-300 border-dashed rounded-lg cursor-pointer bg-gray-50  hover:bg-gray-100">
+                                                    <div class="flex flex-col items-center justify-center pt-5 pb-6">
+                                                        <svg class="w-8 h-8 mb-4 text-gray-500 dark:text-gray-400"
+                                                            aria-hidden="true" xmlns="http://www.w3.org/2000/svg"
+                                                            fill="none" viewBox="0 0 20 16">
+                                                            <path stroke="currentColor" stroke-linecap="round"
+                                                                stroke-linejoin="round" stroke-width="2"
+                                                                d="M13 13h3a3 3 0 0 0 0-6h-.025A5.56 5.56 0 0 0 16 6.5 5.5 5.5 0 0 0 5.207 5.021C5.137 5.017 5.071 5 5 5a4 4 0 0 0 0 8h2.167M10 15V6m0 0L8 8m2-2 2 2" />
+                                                        </svg>
+                                                        <p class="mb-2 text-sm text-gray-500">
+                                                            <span class="font-semibold">Click to upload
+                                                                screenshot</span>
+                                                        <p class="text-xs text-gray-500 ">JPG or PNG can be uploaded
+                                                            (Max Size. 2mb)</p>
+                                                    </div>
+                                                    <input id="dropzone-file" type="file" class="hidden" />
+                                                </label>
+                                            </div>
+
+                                        </div>
+
+                                        <!-- Additional Issues -->
+                                        <div class="flex flex-col">
+                                            <label for="text" class="block mb-2 text-sm font-semibold text-gray-900">
+                                                Additional Issues (Optional)
+                                            </label>
+
+                                            <div class="flex mb-4">
+                                                <span
+                                                    class="inline-flex items-center p-3 text-sm text-gray-900 bg-gray-200 border border-gray-300 rounded-e-0 border-e-0 rounded-s-md">
+                                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"
+                                                        fill="currentColor" class="w-4 h-4 text-gray-500">
+                                                        <path fill-rule="evenodd"
+                                                            d="M4.848 2.771A49.144 49.144 0 0 1 12 2.25c2.43 0 4.817.178 7.152.52 1.978.292 3.348 2.024 3.348 3.97v6.02c0 1.946-1.37 3.678-3.348 3.97a48.901 48.901 0 0 1-3.476.383.39.39 0 0 0-.297.17l-2.755 4.133a.75.75 0 0 1-1.248 0l-2.755-4.133a.39.39 0 0 0-.297-.17 48.9 48.9 0 0 1-3.476-.384c-1.978-.29-3.348-2.024-3.348-3.97V6.741c0-1.946 1.37-3.68 3.348-3.97ZM6.75 8.25a.75.75 0 0 1 .75-.75h9a.75.75 0 0 1 0 1.5h-9a.75.75 0 0 1-.75-.75Zm.75 2.25a.75.75 0 0 0 0 1.5H12a.75.75 0 0 0 0-1.5H7.5Z"
+                                                            clip-rule="evenodd" />
+                                                    </svg>
+
+                                                </span>
+                                                <input type="text" id="website-admin"
+                                                    class="flex-1 block w-full min-w-0 p-3 text-sm font-semibold text-gray-900 border border-gray-300 rounded-none rounded-e-lg focus:ring-blue-500 focus:border-blue-500"
+                                                    placeholder="Provide more information" />
+                                            </div>
+                                        </div>
+
+                                        <!-- Select Preferred Response -->
+                                        <div class="flex flex-col">
+                                            <label for="preferred_response"
+                                                class="block mb-2 text-sm font-semibold text-gray-900 dark:text-white">
+                                                Preferred Response
+                                            </label>
+                                            <select id="preferred_response"
+                                                class="bg-gray-50 border border-gray-300 text-green-900 text-sm rounded-lg focus:ring-gray-500 focus:border-gray-500 block w-full p-2.5">
+                                                <option selected>Choose a Question</option>
+                                                <option>Email</option>
+                                                <option>Phone</option>
+                                            </select>
+                                        </div>
+
+                                    </div>
+
+
+                                    <div class="flex justify-start">
+                                        <a href="#" data-modal-target="submit_report_modal"
+                                            data-modal-toggle="submit_report_modal"
+                                            class="main_btn text-center px-6 py-2.5 text-white text-sm font-medium rounded-lg shadow-md transition-all duration-300 hover:shadow-lg mt-6">
+                                            Submit Report
+                                        </a>
+                                    </div>
+                                </form>
+                            </div>
+                        </div>
+
+
+                        <!-- Report Scam Section -->
+                        <div class="grid grid-cols-1 md:grid-cols-1 lg:grid-cols-3 gap-4 mb-12 p-4 bg-white rounded-lg">
+
+                            <!-- Section Title -->
+                            <div class="col-span-1 flex flex-col overflow-x-auto mb-4">
+                                <label class="font-semibold text-md mb-1">Report Scam</label>
+                                <label class="max-w-xs font-normal text-xs text-gray-500 mb-4">
+                                    Suspect fraudulent activity? Report scams or suspicious behavior to help keep your
+                                    account and others safe.
+                                </label>
+                            </div>
+
+                            <div class="col-span-2 flex justify-between">
+                                <form class="w-full">
+
+                                    <div class="grid sm:grid-cols-2 lg:grid-cols-2 gap-4">
+
+                                        <!-- Select Scam Type -->
+                                        <div class="flex flex-col">
+                                            <label for="scam_type"
+                                                class="block mb-2 text-sm font-semibold text-gray-900">
+                                                Scam Type
+                                            </label>
+
+                                            <select id="scam_type"
+                                                class="bg-gray-50 border border-gray-300 text-green-900 text-sm rounded-lg focus:ring-gray-500 focus:border-gray-500 block w-full p-2.5">
+                                                <option value="">Select Scam Type</option>
+                                                <option value="phishing">Phishing Scams</option>
+                                                <option value="smishing-vishing">Smishing or Vishing (SMS/Call Scams)
+                                                </option>
+                                                <option value="unauthorized-transactions">Unauthorized Transactions
+                                                </option>
+                                                <option value="fake-investments">Fake Investment or Loan Offers</option>
+                                                <option value="account-takeover">Account Takeover Attempts</option>
+                                                <option value="impersonation">Impersonation Scams</option>
+                                                <option value="fake-support">Fake Tech Support</option>
+                                                <option value="fraudulent-payments">Fraudulent Payment Requests</option>
+                                                <option value="social-media-scams">Social Media Scams</option>
+                                                <option value="lottery-scams">Lottery or Prize Scams</option>
+                                            </select>
+                                        </div>
+
+
+                                        <!-- Phone Number -->
+                                        <div class="flex flex-col">
+                                            <label for="text" class="block mb-2 text-sm font-semibold text-gray-900">
+                                                Phone Number
+                                            </label>
+
+                                            <div class="flex mb-4">
+                                                <span
+                                                    class="inline-flex items-center p-3 text-sm text-gray-900 bg-gray-200 border border-gray-300 rounded-e-0 border-e-0 rounded-s-md">
+                                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"
+                                                        fill="currentColor" class="w-4 h-4 text-gray-500">
+                                                        <path fill-rule="evenodd"
+                                                            d="M11.097 1.515a.75.75 0 0 1 .589.882L10.666 7.5h4.47l1.079-5.397a.75.75 0 1 1 1.47.294L16.665 7.5h3.585a.75.75 0 0 1 0 1.5h-3.885l-1.2 6h3.585a.75.75 0 0 1 0 1.5h-3.885l-1.08 5.397a.75.75 0 1 1-1.47-.294l1.02-5.103h-4.47l-1.08 5.397a.75.75 0 1 1-1.47-.294l1.02-5.103H3.75a.75.75 0 0 1 0-1.5h3.885l1.2-6H5.25a.75.75 0 0 1 0-1.5h3.885l1.08-5.397a.75.75 0 0 1 .882-.588ZM10.365 9l-1.2 6h4.47l1.2-6h-4.47Z"
+                                                            clip-rule="evenodd" />
+                                                    </svg>
+
+                                                </span>
+                                                <input type="text" id="website-admin"
+                                                    class="flex-1 block w-full min-w-0 p-3 text-sm font-semibold text-gray-900 border border-gray-300 rounded-none rounded-e-lg focus:ring-blue-500 focus:border-blue-500"
+                                                    placeholder="Enter Phone Number" />
+                                            </div>
+                                        </div>
+
+
+                                        <!-- Scam Description -->
+                                        <div class="flex flex-col w-full">
+                                            <label for="text" class="block mb-2 text-sm font-semibold text-gray-900">
+                                                Description
+                                            </label>
+
+                                            <div class="flex items-center justify-center w-full">
+                                                <textarea id="message" rows="8"
+                                                    class="block p-2.5 w-full text-sm text-gray-900 bg-gray-50 rounded-lg border border-gray-300 focus:ring-blue-500 focus:border-blue-500"
+                                                    placeholder="Send a detailed description about the issue you’ve encountered"></textarea>
+                                            </div>
+                                        </div>
+
+
+                                        <!-- Upload Image -->
+                                        <div class="flex flex-col w-full">
+                                            <label for="text" class="block mb-2 text-sm font-semibold text-gray-900">
+                                                Upload Image
+                                            </label>
+
+                                            <div class="flex items-center justify-center w-full">
+                                                <label for="dropzone-file"
+                                                    class="flex flex-col items-center justify-center w-full h-48 border-2 border-gray-300 border-dashed rounded-lg cursor-pointer bg-gray-50  hover:bg-gray-100">
+                                                    <div class="flex flex-col items-center justify-center pt-5 pb-6">
+                                                        <svg class="w-8 h-8 mb-4 text-gray-500 dark:text-gray-400"
+                                                            aria-hidden="true" xmlns="http://www.w3.org/2000/svg"
+                                                            fill="none" viewBox="0 0 20 16">
+                                                            <path stroke="currentColor" stroke-linecap="round"
+                                                                stroke-linejoin="round" stroke-width="2"
+                                                                d="M13 13h3a3 3 0 0 0 0-6h-.025A5.56 5.56 0 0 0 16 6.5 5.5 5.5 0 0 0 5.207 5.021C5.137 5.017 5.071 5 5 5a4 4 0 0 0 0 8h2.167M10 15V6m0 0L8 8m2-2 2 2" />
+                                                        </svg>
+                                                        <p class="mb-2 text-sm text-gray-500">
+                                                            <span class="font-semibold">Click to upload
+                                                                screenshot</span>
+                                                        <p class="text-xs text-gray-500 ">JPG or PNG can be uploaded
+                                                            (Max Size. 2mb)</p>
+                                                    </div>
+                                                    <input id="dropzone-file" type="file" class="hidden" />
+                                                </label>
+                                            </div>
+
+                                        </div>
+                                    </div>
+
+
+                                    <div class="flex justify-start">
+                                        <a href="#" data-modal-target="submit_report_modal"
+                                            data-modal-toggle="submit_report_modal"
+                                            class="main_btn text-center px-6 py-2.5 text-white text-sm font-medium rounded-lg shadow-md transition-all duration-300 hover:shadow-lg mt-6">
+                                            Submit Report
+                                        </a>
+                                    </div>
+                                </form>
+                            </div>
+                        </div>
+
+
+                        <!-- Social Media Section -->
+                        <div class="grid grid-cols-1 md:grid-cols-1 lg:grid-cols-3 gap-4 mb-12 p-4 bg-white rounded-lg">
+
+                            <!-- Section Title -->
+                            <div class="col-span-1 flex flex-col overflow-x-auto mb-4">
+                                <label class="font-semibold text-md mb-1">Social Media</label>
+                                <label class="max-w-xs font-normal text-xs text-gray-500 mb-4">
+                                    Stay connected and get updates by following us on our verified social media
+                                    channels.
+                                </label>
+                            </div>
+
+                            <div class="col-span-2 flex justify-between">
+                                <form class="w-full">
+
+                                    <div class="grid sm:grid-cols-2 lg:grid-cols-1 gap-4">
+
+                                        <div class="flex flex-col gap-4">
+
+                                            <!-- Facebook -->
+                                            <a href="https://web.facebook.com/SunTrustNG?_rdc=1&_rdr#" target="_blank"
+                                                class="cursor-pointer">
+                                                <div
+                                                    class="flex items-center rounded-md bg-gray-100 hover:bg-blue-100 p-2">
+                                                    <svg class="w-6 h-6 text-blue-600 me-4" fill="currentColor"
+                                                        xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                                                        <path
+                                                            d="M22.675 0h-21.35C.599 0 0 .599 0 1.326v21.348C0 23.4.599 24 1.326 24H12.82v-9.294H9.692v-3.622h3.128V8.414c0-3.097 1.893-4.786 4.659-4.786 1.325 0 2.463.099 2.797.143v3.244l-1.918.001c-1.504 0-1.794.714-1.794 1.762v2.31h3.587l-.467 3.622h-3.12V24h6.116C23.4 24 24 23.4 24 22.674V1.326C24 .599 23.4 0 22.675 0z" />
+                                                    </svg>
+
+                                                    <label class="break-all text-sm">
+                                                        https://web.facebook.com/SunTrustNG?_rdc=1&_rdr#
+                                                    </label>
+                                                </div>
+                                            </a>
+
+
+                                            <!-- Instagram -->
+                                            <a href="https://www.instagram.com/suntrustng" target="_blank">
+                                                <div
+                                                    class="flex items-center rounded-md bg-gray-100 hover:bg-pink-100 p-2">
+                                                    <svg role="img" viewBox="0 0 24 24"
+                                                        class="w-6 h-6 text-red-500 me-4" fill="currentColor"
+                                                        xmlns="http://www.w3.org/2000/svg">
+                                                        <path
+                                                            d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077" />
+                                                    </svg>
+
+
+                                                    <label class="break-all text-sm">
+                                                        https://www.instagram.com/suntrustng
+                                                    </label>
+                                                </div>
+                                            </a>
+
+
+                                            <!-- Twitter -->
+                                            <a href="https://x.com/suntrustng" target="_blank" class="cursor-pointer">
+                                                <div
+                                                    class="flex items-center rounded-md bg-gray-100 hover:bg-gray-100 pd-2">
+                                                    <img src="../images/x_logo.svg" class="w-10 h-10 text-gray-600">
+
+                                                    <label class="break-all text-sm">
+                                                        https://x.com/suntrustng
+                                                    </label>
+                                                </div>
+                                            </a>
+
+
+                                            <!-- LinkedIn -->
+                                            <a href="https://www.linkedin.com/company/linkedinsuntrustng/posts/?feedView=all"
+                                                target="_blank">
+                                                <div
+                                                    class="flex items-center rounded-md bg-gray-100 hover:bg-blue-100 p-2">
+                                                    <svg class="w-6 h-6 text-blue-600 me-4" fill="currentColor"
+                                                        xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                                                        <path
+                                                            d="M22.23 0H1.77C.792 0 0 .792 0 1.77v20.46C0 23.208.792 24 1.77 24h20.46C23.208 24 24 23.208 24 22.23V1.77C24 .792 23.208 0 22.23 0zM7.09 20.454H3.563V9.042H7.09v11.412zM5.324 7.745c-1.125 0-2.033-.91-2.033-2.033 0-1.124.91-2.033 2.033-2.033 1.123 0 2.033.91 2.033 2.033 0 1.123-.91 2.033-2.033 2.033zM20.454 20.454h-3.528v-5.784c0-1.38-.027-3.157-1.923-3.157-1.927 0-2.222 1.505-2.222 3.06v5.881h-3.527V9.042h3.387v1.561h.048c.472-.894 1.623-1.835 3.344-1.835 3.574 0 4.233 2.35 4.233 5.4v6.286z" />
+                                                    </svg>
+
+                                                    <label class="break-all text-sm">
+                                                        https://www.linkedin.com/company/linkedinsuntrustng/posts/?feedView=all
+                                                    </label>
+                                                </div>
+                                            </a>
+                                        </div>
+
+                                    </div>
+                                </form>
+                            </div>
+                        </div>
+
+
+
+                    </div>
+
+
+                    <!-- Legal Tab -->
+                    <div class="hidden rounded-lg bg-gray-50" id="legal" role="tabpanel" aria-labelledby="legal-tab">
+
+                        <!-- Alert Types Section -->
+                        <div class="grid grid-cols-1 md:grid-cols-1 lg:grid-cols-3 gap-8 mb-12 p-4 bg-white rounded-lg">
+
+                            <!-- Section Title -->
+                            <div class="col-span-1 flex flex-col overflow-x-auto mb-4">
+                                <label class="font-semibold text-md mb-1">Legal</label>
+                                <label class="max-w-xs font-normal text-xs text-gray-500 mb-4">
+                                    View important legal information, including terms of use, privacy policy, and
+                                    disclosures about your rights and responsibilities.
+                                </label>
+                            </div>
+
+
+                            <div class="col-span-2 flex flex-codl justify-between">
+                                <form class="w-full">
+                                    <div class="grid sm:grid-cols-1 lg:grid-cols-1 gap-4 mb-8">
+                                        <div class="relative overflow-x-auto shadow-md sm:rounded-lg">
+                                            <table class="w-full text-sm text-left rtl:text-right text-gray-500">
+                                                <tbody>
+                                                    <tr class="bg-white border-b">
+                                                        <th scope="row"
+                                                            class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
+                                                            Terms & Conditions
+                                                        </th>
+
+                                                        <td class="px-4 py-4">
+                                                            Review the rules and guidelines that govern your use of our
+                                                            banking services.
+                                                        </td>
+
+
+                                                        <td class="px-4 py-4">
+                                                            <a href="https://suntrustng.com/terms-of-use/"
+                                                                target="_blank"
+                                                                class="main_btn text-center px-1.5 py-1.5 text-xs text-white font-normal rounded-md shadow-md transition-all duration-300 hover:shadow-lg">
+                                                                View
+                                                            </a>
+                                                        </td>
+                                                    </tr>
+
+
+                                                    <tr class="bg-white border-b">
+                                                        <th scope="row"
+                                                            class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
+                                                            Privacy Policy
+                                                        </th>
+
+                                                        <td class="px-4 py-4">
+                                                            Learn how we collect, use, and protect your personal
+                                                            information.
+                                                        </td>
+
+
+                                                        <td class="px-4 py-4">
+                                                            <a href="https://suntrustng.com/privacy-policy-2023/"
+                                                                target="_blank"
+                                                                class="main_btn text-center px-1.5 py-1.5 text-xs text-white font-normal rounded-md shadow-md transition-all duration-300 hover:shadow-lg">
+                                                                View
+                                                            </atype=>
+                                                        </td>
+                                                    </tr>
+
+                                                </tbody>
+                                            </table>
+                                        </div>
+
+                                    </div>
+                                </form>
+                            </div>
+                        </div>
+
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+
+
+        <!-- Transaction Limit Modal -->
+        <div id="transaction_limit_modal" tabindex="-1"
+            class="hidden overflow-y-auto overflow-x-hidden fixed top-0 right-0 left-0 z-50 justify-center items-center w-full md:inset-0 h-[calc(100%-1rem)] max-h-full animate-zoomIn">
+            <div class="relative w-full max-w-xl max-h-full p-4" style="z-index: 70;" tabindex="-1"
+                aria-labelledby="transaction_limit_modal">
+                <div class="relative bg-white rounded-lg shadow">
+
+                    <!-- Modal Header  -->
+                    <div
+                        class="flex items-center justify-between p-4 text-white bg-green-700 border-b border-gray-200 rounded-t md:p-5">
+
+                        <div class="flex flex-col">
+                            <label class="font-semibold text-md">Change Transaction Pin</label>
+                            <p class="text-xs">Confirm your request to Change your current pin</p>
+                        </div>
+
+                        <button type="button"
+                            class="absolute top-3 end-2.5 text-white bg-transparent hover:bg-gray-200 hover:text-gray-900 rounded-lg text-sm w-8 h-8 ms-auto inline-flex justify-center items-center"
+                            data-modal-hide="transaction_limit_modal">
+                            <svg class="w-3 h-3" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none"
+                                viewBox="0 0 14 14">
+                                <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
+                                    stroke-width="2" d="m1 1 6 6m0 0 6 6M7 7l6-6M7 7l-6 6" />
+                            </svg>
+                            <span class="sr-only">Close modal</span>
+                        </button>
+                    </div>
+
+
+                    <div class="p-4 md:p-5 max-h-96 overflow-auto">
+                        <div class="text-left gap-4">
+                            <p class="text-xs font-normal text-gray-800 ">
+                                Lorem ipsum dolor sit amet consectetur adipisicing elit. Quae dignissimos eaque
+                                minima nisi suscipit. Iusto dolor corporis pariatur nisi voluptatibus porro,
+                                repellendus blanditiis? Eius repudiandae recusandae tempora fugiat quia blanditiis.
+                            </p>
+
+                            <p class="text-xs font-normal text-gray-800 ">
+                                Lorem ipsum dolor sit amet consectetur adipisicing elit. Quae dignissimos eaque
+                                minima nisi suscipit. Iusto dolor corporis pariatur nisi voluptatibus porro,
+                                repellendus blanditiis? Eius repudiandae recusandae tempora fugiat quia blanditiis.
+                            </p>
+
+                            <p class="text-xs font-normal text-gray-800 ">
+                                Lorem ipsum dolor sit amet consectetur adipisicing elit. Quae dignissimos eaque
+                                minima nisi suscipit. Iusto dolor corporis pariatur nisi voluptatibus porro,
+                                repellendus blanditiis? Eius repudiandae recusandae tempora fugiat quia blanditiis.
+                            </p>
+
+                            <p class="text-xs font-normal text-gray-800 ">
+                                Lorem ipsum dolor sit amet consectetur adipisicing elit. Quae dignissimos eaque
+                                minima nisi suscipit. Iusto dolor corporis pariatur nisi voluptatibus porro,
+                                repellendus blanditiis? Eius repudiandae recusandae tempora fugiat quia blanditiis.
+                            </p>
+                        </div>
+                    </div>
+
+
+                    <!-- Modal footer -->
+                    <div class="flex items-center justify-center p-4 md:p-5 border-t border-gray-200 rounded-b">
+
+                        <button data-modal-hide="transaction_limit_modal"
+                            class="main_btn text-center px-6 py-2.5 text-white text-sm font-medium rounded-lg shadow-md transition-all duration-300 hover:shadow-lg">
+                            Accept
+                        </button>
+
+                        <button data-modal-hide="transaction_limit_modal" type="button"
+                            class="py-2.5 px-5 ms-3 text-sm font-medium text-red-900 focus:outline-none bg-white rounded-lg border border-red-600">
+                            Reject
+                        </button>
+
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+
+        <!-- Change Transaction Pin Modal -->
+        <div id="change_pin_modal" tabindex="-1"
+            class="hidden overflow-y-auto overflow-x-hidden fixed top-0 right-0 left-0 z-50 justify-center items-center w-full md:inset-0 h-[calc(100%-1rem)] max-h-full animate-zoomIn">
+            <div class="relative w-full max-w-md max-h-full p-4" style="z-index: 70;" tabindex="-1"
+                aria-labelledby="change_pin_modal">
+                <div class="relative bg-white rounded-lg shadow">
+
+                    <!-- Modal Header  -->
+                    <div
+                        class="flex items-center justify-between p-4 text-white bg-green-700 border-b border-gray-200 rounded-t md:p-5">
+
+                        <div class="flex flex-col">
+                            <label class="font-semibold text-md">Change Transaction Pin</label>
+                            <p class="text-xs">Confirm your request to Change your current pin</p>
+                        </div>
+
+                        <button type="button"
+                            class="absolute top-3 end-2.5 text-white bg-transparent hover:bg-gray-200 hover:text-gray-900 rounded-lg text-sm w-8 h-8 ms-auto inline-flex justify-center items-center"
+                            data-modal-hide="change_pin_modal">
+                            <svg class="w-3 h-3" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none"
+                                viewBox="0 0 14 14">
+                                <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
+                                    stroke-width="2" d="m1 1 6 6m0 0 6 6M7 7l6-6M7 7l-6 6" />
+                            </svg>
+                            <span class="sr-only">Close modal</span>
+                        </button>
+                    </div>
+
+
+                    <div class="p-4 text-center md:p-5">
+                        <div class="flex items-center justify-center mb-8">
+                            <label class="text-xs font-normal text-gray-800 ">
+                                Are you sure you want to Change this pin? It would be required from you when you want to
+                                perform a transaction. You can come back to this page and change the pin at any time.
+                            </label>
+                        </div>
+
+                        <div class="flex items-center justify-center">
+                            <button data-modal-hide="change_pin_modal"
+                                class="main_btn text-center px-6 py-2.5 text-white text-sm font-medium rounded-lg shadow-md transition-all duration-300 hover:shadow-lg">
+                                Yes, I'm sure
+                            </button>
+
+                            <button data-modal-hide="change_pin_modal" type="button"
+                                class="py-2.5 px-5 ms-3 text-sm font-medium text-gray-900 focus:outline-none bg-white rounded-lg border border-gray-300 hover:bg-gray-100 hover:text-gray-800">
+                                No, cancel
+                            </button>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+        <!-- Change Password Modal -->
+        <div id="change_password_modal" tabindex="-1"
+            class="hidden overflow-y-auto overflow-x-hidden fixed top-0 right-0 left-0 z-50 justify-center items-center w-full md:inset-0 h-[calc(100%-1rem)] max-h-full animate-zoomIn">
+            <div class="relative w-full max-w-md max-h-full p-4" style="z-index: 70;" tabindex="-1"
+                aria-labelledby="change_password_modal">
+                <div class="relative bg-white rounded-lg shadow">
+
+                    <!-- Modal Header  -->
+                    <div
+                        class="flex items-center justify-between p-4 text-white bg-green-700 border-b border-gray-200 rounded-t md:p-5">
+
+                        <div class="flex flex-col">
+                            <label class="font-semibold text-md">Change Login Password</label>
+                            <p class="text-xs">Confirm your request to Change your current password</p>
+                        </div>
+
+                        <button type="button"
+                            class="absolute top-3 end-2.5 text-white bg-transparent hover:bg-gray-200 hover:text-gray-900 rounded-lg text-sm w-8 h-8 ms-auto inline-flex justify-center items-center"
+                            data-modal-hide="change_password_modal">
+                            <svg class="w-3 h-3" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none"
+                                viewBox="0 0 14 14">
+                                <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
+                                    stroke-width="2" d="m1 1 6 6m0 0 6 6M7 7l6-6M7 7l-6 6" />
+                            </svg>
+                            <span class="sr-only">Close modal</span>
+                        </button>
+                    </div>
+
+
+                    <div class="p-4 text-center md:p-5">
+                        <div class="flex items-center justify-center mb-8">
+                            <label class="text-xs font-normal text-gray-800 ">
+                                Are you sure you want to Change this password? It would be required from you when you
+                                want to Login. You can come back to this page and change the password at any time.
+                            </label>
+                        </div>
+
+                        <div class="flex items-center justify-center">
+                            <button data-modal-hide="change_password_modal"
+                                class="main_btn text-center px-6 py-2.5 text-white text-sm font-medium rounded-lg shadow-md transition-all duration-300 hover:shadow-lg">
+                                Yes, I'm sure
+                            </button>
+
+                            <button data-modal-hide="change_password_modal" type="button"
+                                class="py-2.5 px-5 ms-3 text-sm font-medium text-gray-900 focus:outline-none bg-white rounded-lg border border-gray-300 hover:bg-gray-100 hover:text-gray-800">
+                                No, cancel
+                            </button>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+        <!-- Submit Report Modal -->
+        <div id="submit_report_modal" tabindex="-1"
+            class="hidden overflow-y-auto overflow-x-hidden fixed top-0 right-0 left-0 z-50 justify-center items-center w-full md:inset-0 h-[calc(100%-1rem)] max-h-full animate-zoomIn">
+            <div class="relative w-full max-w-md max-h-full p-4" style="z-index: 70;" tabindex="-1"
+                aria-labelledby="submit_report_modal">
+                <div class="relative bg-white rounded-lg shadow">
+
+                    <!-- Modal Header  -->
+                    <div
+                        class="flex items-center justify-between p-4 text-white bg-green-700 border-b border-gray-200 rounded-t md:p-5">
+
+                        <div class="flex flex-col">
+                            <label class="font-semibold text-md">Report Error</label>
+                            <p class="text-xs">Confirm your provided information to report the error</p>
+                        </div>
+
+                        <button type="button"
+                            class="absolute top-3 end-2.5 text-white bg-transparent hover:bg-gray-200 hover:text-gray-900 rounded-lg text-sm w-8 h-8 ms-auto inline-flex justify-center items-center"
+                            data-modal-hide="submit_report_modal">
+                            <svg class="w-3 h-3" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none"
+                                viewBox="0 0 14 14">
+                                <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
+                                    stroke-width="2" d="m1 1 6 6m0 0 6 6M7 7l6-6M7 7l-6 6" />
+                            </svg>
+                            <span class="sr-only">Close modal</span>
+                        </button>
+                    </div>
+
+
+                    <div class="p-4 text-center md:p-5">
+                        <div class="flex items-center justify-center mb-8">
+                            <label class="text-xs font-normal text-gray-800 ">
+                                Are you sure you want to submit this error transaction report? Please confirm that all
+                                the details provided are correct. Once submitted, we will begin our investigation based
+                                on the information you’ve shared.
+                            </label>
+                        </div>
+
+                        <div class="flex items-center justify-center">
+                            <button data-modal-hide="submit_report_modal"
+                                class="main_btn text-center px-6 py-2.5 text-white text-sm font-medium rounded-lg shadow-md transition-all duration-300 hover:shadow-lg">
+                                Yes, I'm sure
+                            </button>
+
+                            <button data-modal-hide="submit_report_modal" type="button"
+                                class="py-2.5 px-5 ms-3 text-sm font-medium text-gray-900 focus:outline-none bg-white rounded-lg border border-gray-300 hover:bg-gray-100 hover:text-gray-800">
+                                No, cancel
+                            </button>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+        <!-- Reset Transaction Pin Modal -->
+        <div id="reset_pin_modal" tabindex="-1"
+            class="hidden overflow-y-auto overflow-x-hidden fixed top-0 right-0 left-0 z-50 justify-center items-center w-full md:inset-0 h-[calc(100%-1rem)] max-h-full animate-zoomIn">
+            <div class="relative w-full max-w-md max-h-full p-4" style="z-index: 70;" tabindex="-1"
+                aria-labelledby="reset_pin_modal">
+                <div class="relative bg-white rounded-lg shadow">
+
+                    <!-- Modal Header  -->
+                    <div
+                        class="flex items-center justify-between p-4 text-white bg-green-700 border-b border-gray-200 rounded-t md:p-5">
+
+                        <div class="flex flex-col">
+                            <label class="font-semibold text-md">Reset Transaction Pin</label>
+                            <p class="text-xs">Confirm your request to Reset your current pin</p>
+                        </div>
+
+                        <button type="button"
+                            class="absolute top-3 end-2.5 text-white bg-transparent hover:bg-gray-200 hover:text-gray-900 rounded-lg text-sm w-8 h-8 ms-auto inline-flex justify-center items-center"
+                            data-modal-hide="reset_pin_modal">
+                            <svg class="w-3 h-3" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none"
+                                viewBox="0 0 14 14">
+                                <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
+                                    stroke-width="2" d="m1 1 6 6m0 0 6 6M7 7l6-6M7 7l-6 6" />
+                            </svg>
+                            <span class="sr-only">Close modal</span>
+                        </button>
+                    </div>
+
+
+                    <div class="p-4 text-center md:p-5">
+                        <div class="flex items-center justify-center mb-8">
+                            <label class="text-xs font-normal text-gray-800 ">
+                                Are you sure you want to Reset this pin? You can come back to this page and reset the
+                                pin at any time.
+                            </label>
+                        </div>
+
+                        <div class="flex items-center justify-center">
+                            <button data-modal-hide="reset_pin_modal"
+                                class="main_btn text-center px-6 py-2.5 text-white text-sm font-medium rounded-lg shadow-md transition-all duration-300 hover:shadow-lg">
+                                Yes, I'm sure
+                            </button>
+
+                            <button data-modal-hide="reset_pin_modal" type="button"
+                                class="py-2.5 px-5 ms-3 text-sm font-medium text-gray-900 focus:outline-none bg-white rounded-lg border border-gray-300 hover:bg-gray-100 hover:text-gray-800">
+                                No, cancel
+                            </button>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+        <!-- Secret Question Modal -->
+        <div id="secret_question_modal" tabindex="-1"
+            class="hidden overflow-y-auto overflow-x-hidden fixed top-0 right-0 left-0 z-50 justify-center items-center w-full md:inset-0 h-[calc(100%-1rem)] max-h-full animate-zoomIn">
+            <div class="relative w-full max-w-md max-h-full p-4" style="z-index: 70;" tabindex="-1"
+                aria-labelledby="secret_question_modal">
+                <div class="relative bg-white rounded-lg shadow">
+
+                    <!-- Modal Header  -->
+                    <div
+                        class="flex items-center justify-between p-4 text-white bg-green-700 border-b border-gray-200 rounded-t md:p-5">
+
+                        <div class="flex flex-col">
+                            <label class="font-semibold text-md">Secret Question</label>
+                            <p class="text-xs">Confirm your request to Change your Security Questions.</p>
+                        </div>
+
+                        <button type="button"
+                            class="absolute top-3 end-2.5 text-white bg-transparent hover:bg-gray-200 hover:text-gray-900 rounded-lg text-sm w-8 h-8 ms-auto inline-flex justify-center items-center"
+                            data-modal-hide="secret_question_modal">
+                            <svg class="w-3 h-3" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none"
+                                viewBox="0 0 14 14">
+                                <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
+                                    stroke-width="2" d="m1 1 6 6m0 0 6 6M7 7l6-6M7 7l-6 6" />
+                            </svg>
+                            <span class="sr-only">Close modal</span>
+                        </button>
+                    </div>
+
+
+                    <div class="p-4 text-center md:p-5">
+                        <div class="flex items-center justify-center mb-8">
+                            <label class="text-xs font-normal text-gray-800 ">
+                                Are you sure you want to Change your security question? It would be required from you
+                                when you want to perform a transaction. You can come back to this page and change the
+                                pin at any time.
+                            </label>
+                        </div>
+
+                        <div class="flex items-center justify-center">
+                            <button data-modal-hide="secret_question_modal"
+                                class="main_btn text-center px-6 py-2.5 text-white text-sm font-medium rounded-lg shadow-md transition-all duration-300 hover:shadow-lg">
+                                Yes, Change Question
+                            </button>
+
+                            <button data-modal-hide="secret_question_modal" type="button"
+                                class="py-2.5 px-5 ms-3 text-sm font-medium text-gray-900 focus:outline-none bg-white rounded-lg border border-gray-300 hover:bg-gray-100 hover:text-gray-800">
+                                No, cancel
+                            </button>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+        <!-- Save Changes Modal -->
+        <div id="save_changes_modal" tabindex="-1"
+            class="hidden overflow-y-auto overflow-x-hidden fixed top-0 right-0 left-0 z-50 justify-center items-center w-full md:inset-0 h-[calc(100%-1rem)] max-h-full animate-zoomIn">
+            <div class="relative w-full max-w-md max-h-full p-4" style="z-index: 70;" tabindex="-1"
+                aria-labelledby="save_changes_modal">
+                <div class="relative bg-white rounded-lg shadow">
+
+                    <!-- Modal Header  -->
+                    <div
+                        class="flex items-center justify-between p-4 text-white bg-green-700 border-b border-gray-200 rounded-t md:p-5">
+
+                        <div class="flex flex-col">
+                            <label class="font-semibold text-md">Save Changes</label>
+                            <p class="text-xs">Confirm your request to save the changes you have just made.</p>
+                        </div>
+
+                        <button type="button"
+                            class="absolute top-3 end-2.5 text-white bg-transparent hover:bg-gray-200 hover:text-gray-900 rounded-lg text-sm w-8 h-8 ms-auto inline-flex justify-center items-center"
+                            data-modal-hide="save_changes_modal">
+                            <svg class="w-3 h-3" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none"
+                                viewBox="0 0 14 14">
+                                <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
+                                    stroke-width="2" d="m1 1 6 6m0 0 6 6M7 7l6-6M7 7l-6 6" />
+                            </svg>
+                            <span class="sr-only">Close modal</span>
+                        </button>
+                    </div>
+
+
+                    <div class="p-4 text-center md:p-5">
+                        <div class="flex items-center justify-center mb-8">
+                            <label class="text-xs font-normal text-gray-800 ">
+                                Are you sure you want to save the changes you’ve made here? You can always come back to
+                                this page to reverse the change.
+                            </label>
+                        </div>
+
+                        <div class="flex items-center justify-center">
+                            <button data-modal-hide="save_changes_modal"
+                                class="main_btn text-center px-6 py-2.5 text-white text-sm font-medium rounded-lg shadow-md transition-all duration-300 hover:shadow-lg">
+                                Yes, Save Changes
+                            </button>
+
+                            <button data-modal-hide="save_changes_modal" type="button"
+                                class="py-2.5 px-5 ms-3 text-sm font-medium text-gray-900 focus:outline-none bg-white rounded-lg border border-gray-300 hover:bg-gray-100 hover:text-gray-800">
+                                No, cancel
+                            </button>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+    </div>
+
+</body>
+
+</html>
