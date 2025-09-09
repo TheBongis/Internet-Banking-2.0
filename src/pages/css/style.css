@@ -51,7 +51,7 @@
 
 .green_bground {
     background-color: #005D30;
-    background-image: url('/src/images/landing_image_2.png');
+    background-image: url('../images/landing_image_2.png');
     background-size: cover;
     /* background-attachment: fixed; */
     background-position: center;
